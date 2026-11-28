@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated": "2026-11-28T18:31:07+0000",
+  "updated": "2026-11-28T19:02:35+0000",
   "races": [
     {
       "time": "11:40",
@@ -738,11 +738,11 @@
           "odds": "9/2",
           "jockey": "Harry Davies",
           "trainer": "S Crisford",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.02,
+          "bank": -849.4
         }
       ]
     },
@@ -811,8 +811,8 @@
           "jockey": "Cieren Fallon",
           "trainer": "W J Haggas",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -822,32 +822,32 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 28,
+    "settled": 29,
     "won": 8,
-    "placed": 8,
+    "placed": 9,
     "lost": 12,
-    "nr": 2,
-    "pending": 4
+    "nr": 3,
+    "pending": 2
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 34,
-    "bet_horses": 28,
-    "total_stake": 9.6
+    "bet_horses": 29,
+    "total_stake": 9.3
   },
-  "staked": 8.4,
-  "returned": 8.56,
-  "profit": 0.16,
+  "staked": 8.7,
+  "returned": 8.84,
+  "profit": 0.14,
   "bank": {
     "start": -849.54,
-    "end": -849.38,
+    "end": -849.4,
     "next_stake": 0.3,
     "ladder": [
       3
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -849.38
+    "season_end": -849.4
   }
 }
