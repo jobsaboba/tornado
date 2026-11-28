@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated": "2026-11-28T19:31:16+0000",
+  "updated": "2026-11-28T20:31:32+0000",
   "races": [
     {
       "time": "11:40",
@@ -786,11 +786,11 @@
           "odds": "5/2",
           "jockey": "Kaiya Fraser",
           "trainer": "R Menzies",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -850.0
         }
       ]
     },
@@ -822,32 +822,33 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 30,
+    "settled": 31,
     "won": 8,
     "placed": 9,
-    "lost": 13,
+    "lost": 14,
     "nr": 3,
-    "pending": 1
+    "pending": 0
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 34,
-    "bet_horses": 30,
+    "bet_horses": 31,
     "total_stake": 9.3
   },
-  "staked": 9.0,
+  "staked": 9.3,
   "returned": 8.84,
-  "profit": -0.16,
+  "profit": -0.46,
   "bank": {
     "start": -849.54,
-    "end": -849.7,
-    "next_stake": 0.3,
+    "end": -850.0,
+    "next_stake": 0.6,
     "ladder": [
+      3,
       3
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -849.7
+    "season_end": -850.0
   }
 }
