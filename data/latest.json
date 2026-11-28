@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated": "2026-11-28T15:01:06+0000",
+  "updated": "2026-11-28T15:31:10+0000",
   "races": [
     {
       "time": "11:40",
@@ -474,11 +474,11 @@
           "odds": "4/1",
           "jockey": "G Sheehan",
           "trainer": "Jamie Snowden",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.72,
+          "bank": -847.83
         }
       ]
     },
@@ -498,11 +498,11 @@
           "odds": "9/4",
           "jockey": "Kielan Woods",
           "trainer": "F O'Brien",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -848.13
         }
       ]
     },
@@ -522,11 +522,11 @@
           "odds": "14/1",
           "jockey": "Harry Cobden",
           "trainer": "A McNamara",
-          "pos": 0,
-          "res": null,
+          "pos": 10,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -848.43
         }
       ]
     },
@@ -546,11 +546,11 @@
           "odds": "5/2",
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -848.73
         }
       ]
     },
@@ -822,32 +822,32 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 17,
-    "won": 6,
+    "settled": 21,
+    "won": 7,
     "placed": 5,
-    "lost": 6,
+    "lost": 9,
     "nr": 2,
-    "pending": 15
+    "pending": 11
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 34,
-    "bet_horses": 17,
+    "bet_horses": 21,
     "total_stake": 9.6
   },
-  "staked": 5.1,
-  "returned": 6.09,
-  "profit": 0.99,
+  "staked": 6.3,
+  "returned": 7.11,
+  "profit": 0.81,
   "bank": {
     "start": -849.54,
-    "end": -848.55,
+    "end": -848.73,
     "next_stake": 0.3,
     "ladder": [
       3
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -848.55
+    "season_end": -848.73
   }
 }
