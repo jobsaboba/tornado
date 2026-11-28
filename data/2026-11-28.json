@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updated": "2026-11-28T15:31:10+0000",
+  "updated": "2026-11-28T16:01:30+0000",
   "races": [
     {
       "time": "11:40",
@@ -571,10 +571,10 @@
           "jockey": "Adam Wedge",
           "trainer": "David Dennis",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -849.03
         }
       ]
     },
@@ -594,11 +594,11 @@
           "odds": "8/1",
           "jockey": "R P McLernon",
           "trainer": "J & A O'Neill",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.09,
+          "bank": -848.94
         }
       ]
     },
@@ -618,11 +618,11 @@
           "odds": "11/10",
           "jockey": "Mr H C Swan",
           "trainer": "G Elliott",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.12,
+          "bank": -849.06
         }
       ]
     },
@@ -822,32 +822,32 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 21,
+    "settled": 24,
     "won": 7,
-    "placed": 5,
-    "lost": 9,
+    "placed": 7,
+    "lost": 10,
     "nr": 2,
-    "pending": 11
+    "pending": 8
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 34,
-    "bet_horses": 21,
+    "bet_horses": 24,
     "total_stake": 9.6
   },
-  "staked": 6.3,
-  "returned": 7.11,
-  "profit": 0.81,
+  "staked": 7.2,
+  "returned": 7.68,
+  "profit": 0.48,
   "bank": {
     "start": -849.54,
-    "end": -848.73,
+    "end": -849.06,
     "next_stake": 0.3,
     "ladder": [
       3
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -848.73
+    "season_end": -849.06
   }
 }
