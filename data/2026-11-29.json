@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated": "2026-11-29T14:30:37+0000",
+  "updated": "2026-11-29T15:00:36+0000",
   "races": [
     {
       "time": "12:00",
@@ -306,11 +306,11 @@
           "odds": "5/2",
           "jockey": "Ryan Mania",
           "trainer": "M Todhunter",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.15,
+          "bank": -848.28
         }
       ]
     },
@@ -414,26 +414,26 @@
   "score": {
     "picks": 17,
     "races": 17,
-    "settled": 12,
+    "settled": 13,
     "won": 4,
-    "placed": 4,
+    "placed": 5,
     "lost": 4,
     "nr": 1,
-    "pending": 4
+    "pending": 3
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 17,
-    "bet_horses": 12,
+    "bet_horses": 13,
     "total_stake": 9.6
   },
-  "staked": 7.2,
-  "returned": 9.07,
-  "profit": 1.87,
+  "staked": 7.8,
+  "returned": 9.52,
+  "profit": 1.72,
   "bank": {
     "start": -850.0,
-    "end": -848.13,
+    "end": -848.28,
     "next_stake": 0.6,
     "ladder": [
       3,
@@ -441,6 +441,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -848.13
+    "season_end": -848.28
   }
 }
