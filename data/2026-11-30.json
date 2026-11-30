@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T20:00:59+0000",
+  "updated": "2026-11-30T20:32:06+0000",
   "races": [
     {
       "time": "12:00",
@@ -594,11 +594,11 @@
           "odds": "7/2",
           "jockey": "L Morris",
           "trainer": "D M Simcock",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -847.48
         }
       ]
     },
@@ -630,34 +630,32 @@
   "score": {
     "picks": 26,
     "races": 26,
-    "settled": 17,
+    "settled": 18,
     "won": 6,
     "placed": 5,
-    "lost": 6,
+    "lost": 7,
     "nr": 8,
-    "pending": 1
+    "pending": 0
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 26,
-    "bet_horses": 17,
+    "bet_horses": 18,
     "total_stake": 5.4
   },
-  "staked": 5.1,
+  "staked": 5.4,
   "returned": 7.34,
-  "profit": 2.24,
+  "profit": 1.94,
   "bank": {
     "start": -849.42,
-    "end": -847.18,
-    "next_stake": 0.3,
+    "end": -847.48,
+    "next_stake": 0.2,
     "ladder": [
-      1,
-      2,
       2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -847.18
+    "season_end": -847.48
   }
 }
