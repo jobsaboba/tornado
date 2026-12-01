@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-12-01T19:01:25+0000",
+  "updated": "2026-12-01T19:31:12+0000",
   "races": [
     {
       "time": "11:50",
@@ -642,11 +642,11 @@
           "odds": "8/1",
           "jockey": "Ryan Kavanagh",
           "trainer": "Ian Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.2,
+          "bank": -843.69
         }
       ]
     },
@@ -678,32 +678,32 @@
   "score": {
     "picks": 28,
     "races": 28,
-    "settled": 24,
+    "settled": 25,
     "won": 10,
     "placed": 6,
-    "lost": 8,
+    "lost": 9,
     "nr": 2,
-    "pending": 2
+    "pending": 1
   },
   "day": {
     "bet": 0.2,
     "units": 2,
     "horses": 28,
-    "bet_horses": 24,
+    "bet_horses": 25,
     "total_stake": 5.2
   },
-  "staked": 4.8,
+  "staked": 5.0,
   "returned": 8.79,
-  "profit": 3.99,
+  "profit": 3.79,
   "bank": {
     "start": -847.48,
-    "end": -843.49,
+    "end": -843.69,
     "next_stake": 0.2,
     "ladder": [
       2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -843.49
+    "season_end": -843.69
   }
 }
