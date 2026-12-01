@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-12-01T13:00:55+0000",
+  "updated": "2026-12-01T14:01:11+0000",
   "races": [
     {
       "time": "11:50",
@@ -114,11 +114,11 @@
           "odds": "5/2",
           "jockey": "Mr P W Mullins",
           "trainer": "W P Mullins",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": 0.3,
+          "bank": -847.58
         }
       ]
     },
@@ -138,11 +138,11 @@
           "odds": "6/1",
           "jockey": "B S Hughes",
           "trainer": "R Menzies",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": 0.02,
+          "bank": -847.56
         }
       ]
     },
@@ -162,11 +162,11 @@
           "odds": "10/1",
           "jockey": "Benjamin Macey",
           "trainer": "J W Mullins",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": 1.2,
+          "bank": -846.36
         }
       ]
     },
@@ -678,32 +678,32 @@
   "score": {
     "picks": 28,
     "races": 28,
-    "settled": 4,
-    "won": 1,
-    "placed": 0,
+    "settled": 7,
+    "won": 3,
+    "placed": 1,
     "lost": 3,
     "nr": 2,
-    "pending": 22
+    "pending": 19
   },
   "day": {
     "bet": 0.2,
     "units": 2,
     "horses": 28,
-    "bet_horses": 4,
+    "bet_horses": 7,
     "total_stake": 5.2
   },
-  "staked": 0.8,
-  "returned": 0.4,
-  "profit": -0.4,
+  "staked": 1.4,
+  "returned": 2.52,
+  "profit": 1.12,
   "bank": {
     "start": -847.48,
-    "end": -847.88,
+    "end": -846.36,
     "next_stake": 0.2,
     "ladder": [
       2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -847.88
+    "season_end": -846.36
   }
 }
