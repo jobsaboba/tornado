@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-12-01T18:31:05+0000",
+  "updated": "2026-12-01T19:01:25+0000",
   "races": [
     {
       "time": "11:50",
@@ -594,11 +594,11 @@
           "odds": "5/1",
           "jockey": "Charles Bishop",
           "trainer": "Miss E C Lavelle",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": 0.0,
+          "bank": -843.29
         }
       ]
     },
@@ -618,11 +618,11 @@
           "odds": "15/8",
           "jockey": "C Lee",
           "trainer": "J Parr",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.2,
+          "bank": -843.49
         }
       ]
     },
@@ -678,32 +678,32 @@
   "score": {
     "picks": 28,
     "races": 28,
-    "settled": 22,
+    "settled": 24,
     "won": 10,
-    "placed": 5,
-    "lost": 7,
+    "placed": 6,
+    "lost": 8,
     "nr": 2,
-    "pending": 4
+    "pending": 2
   },
   "day": {
     "bet": 0.2,
     "units": 2,
     "horses": 28,
-    "bet_horses": 22,
+    "bet_horses": 24,
     "total_stake": 5.2
   },
-  "staked": 4.4,
-  "returned": 8.59,
-  "profit": 4.19,
+  "staked": 4.8,
+  "returned": 8.79,
+  "profit": 3.99,
   "bank": {
     "start": -847.48,
-    "end": -843.29,
+    "end": -843.49,
     "next_stake": 0.2,
     "ladder": [
       2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -843.29
+    "season_end": -843.49
   }
 }
