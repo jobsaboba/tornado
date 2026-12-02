@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T14:30:59+0000",
+  "updated": "2026-12-02T15:01:04+0000",
   "races": [
     {
       "time": "12:50",
@@ -162,11 +162,11 @@
           "odds": "15/8",
           "jockey": "Marco Ghiani",
           "trainer": "James Owen",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.34,
+          "bank": -844.32
         }
       ]
     },
@@ -186,11 +186,11 @@
           "odds": "11/8",
           "jockey": "Harry Cobden",
           "trainer": "A J Honeyball",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.25,
+          "bank": -844.07
         }
       ]
     },
@@ -702,26 +702,26 @@
   "score": {
     "picks": 29,
     "races": 29,
-    "settled": 5,
-    "won": 1,
+    "settled": 7,
+    "won": 3,
     "placed": 1,
     "lost": 3,
     "nr": 1,
-    "pending": 23
+    "pending": 21
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 29,
-    "bet_horses": 5,
+    "bet_horses": 7,
     "total_stake": 8.4
   },
-  "staked": 1.5,
-  "returned": 0.73,
-  "profit": -0.77,
+  "staked": 2.1,
+  "returned": 1.92,
+  "profit": -0.18,
   "bank": {
     "start": -843.89,
-    "end": -844.66,
+    "end": -844.07,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -730,6 +730,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -844.66
+    "season_end": -844.07
   }
 }
