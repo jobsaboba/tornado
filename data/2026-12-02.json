@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T13:31:07+0000",
+  "updated": "2026-12-02T14:01:03+0000",
   "races": [
     {
       "time": "12:50",
@@ -91,10 +91,10 @@
           "jockey": "Billy Loughnane",
           "trainer": "Miss Gay Kelleway",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -844.26
         }
       ]
     },
@@ -702,26 +702,26 @@
   "score": {
     "picks": 29,
     "races": 29,
-    "settled": 2,
+    "settled": 3,
     "won": 1,
     "placed": 0,
-    "lost": 1,
+    "lost": 2,
     "nr": 1,
-    "pending": 26
+    "pending": 25
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 29,
-    "bet_horses": 2,
+    "bet_horses": 3,
     "total_stake": 8.4
   },
-  "staked": 0.6,
+  "staked": 0.9,
   "returned": 0.53,
-  "profit": -0.07,
+  "profit": -0.37,
   "bank": {
     "start": -843.89,
-    "end": -843.96,
+    "end": -844.26,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -730,6 +730,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -843.96
+    "season_end": -844.26
   }
 }
