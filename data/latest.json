@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T16:31:07+0000",
+  "updated": "2026-12-02T17:01:07+0000",
   "races": [
     {
       "time": "12:50",
@@ -402,11 +402,11 @@
           "odds": "9/4",
           "jockey": "H Crouch",
           "trainer": "Jack Jones",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.4,
+          "bank": -843.47
         }
       ]
     },
@@ -426,11 +426,11 @@
           "odds": "11/2",
           "jockey": "Jack Callan",
           "trainer": "J Candlish",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.99,
+          "bank": -842.48
         }
       ]
     },
@@ -702,26 +702,26 @@
   "score": {
     "picks": 29,
     "races": 29,
-    "settled": 15,
-    "won": 5,
+    "settled": 17,
+    "won": 7,
     "placed": 3,
     "lost": 7,
     "nr": 1,
-    "pending": 13
+    "pending": 11
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 29,
-    "bet_horses": 15,
+    "bet_horses": 17,
     "total_stake": 8.4
   },
-  "staked": 4.5,
-  "returned": 4.52,
-  "profit": 0.02,
+  "staked": 5.1,
+  "returned": 6.51,
+  "profit": 1.41,
   "bank": {
     "start": -843.89,
-    "end": -843.87,
+    "end": -842.48,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -730,6 +730,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -843.87
+    "season_end": -842.48
   }
 }
