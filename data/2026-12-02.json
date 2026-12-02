@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T15:31:13+0000",
+  "updated": "2026-12-02T16:01:11+0000",
   "races": [
     {
       "time": "12:50",
@@ -282,11 +282,11 @@
           "odds": "9/4",
           "jockey": "Billy Loughnane",
           "trainer": "G Boughey",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.08,
+          "bank": -844.05
         }
       ]
     },
@@ -306,11 +306,11 @@
           "odds": "5/2",
           "jockey": "Patrick McGettigan",
           "trainer": "J P Murtagh",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -844.35
         }
       ]
     },
@@ -330,11 +330,11 @@
           "odds": "11/2",
           "jockey": "Mark Winn",
           "trainer": "D O'Meara",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -844.65
         }
       ]
     },
@@ -702,26 +702,26 @@
   "score": {
     "picks": 29,
     "races": 29,
-    "settled": 10,
+    "settled": 13,
     "won": 4,
-    "placed": 2,
-    "lost": 4,
+    "placed": 3,
+    "lost": 6,
     "nr": 1,
-    "pending": 18
+    "pending": 15
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 29,
-    "bet_horses": 10,
+    "bet_horses": 13,
     "total_stake": 8.4
   },
-  "staked": 3.0,
-  "returned": 2.92,
-  "profit": -0.08,
+  "staked": 3.9,
+  "returned": 3.14,
+  "profit": -0.76,
   "bank": {
     "start": -843.89,
-    "end": -843.97,
+    "end": -844.65,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -730,6 +730,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -843.97
+    "season_end": -844.65
   }
 }
