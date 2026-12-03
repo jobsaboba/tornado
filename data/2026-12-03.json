@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03T18:31:14+0000",
+  "updated": "2026-12-03T19:01:03+0000",
   "races": [
     {
       "time": "11:30",
@@ -450,11 +450,11 @@
           "odds": "15/8",
           "jockey": "Rhys Elliott",
           "trainer": "P Morris",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.12,
+          "bank": -840.35
         }
       ]
     },
@@ -558,26 +558,26 @@
   "score": {
     "picks": 23,
     "races": 23,
-    "settled": 18,
+    "settled": 19,
     "won": 7,
-    "placed": 6,
+    "placed": 7,
     "lost": 5,
     "nr": 0,
-    "pending": 5
+    "pending": 4
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 23,
-    "bet_horses": 18,
+    "bet_horses": 19,
     "total_stake": 9.2
   },
-  "staked": 7.2,
-  "returned": 11.03,
-  "profit": 3.83,
+  "staked": 7.6,
+  "returned": 11.31,
+  "profit": 3.71,
   "bank": {
     "start": -844.06,
-    "end": -840.23,
+    "end": -840.35,
     "next_stake": 0.4,
     "ladder": [
       1,
@@ -587,6 +587,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -840.23
+    "season_end": -840.35
   }
 }
