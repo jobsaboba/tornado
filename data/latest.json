@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03T05:30:02+0000",
+  "updated": "2026-12-03T13:01:07+0000",
   "races": [
     {
       "time": "11:30",
@@ -18,11 +18,11 @@
           "odds": "7/4",
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.13,
+          "bank": -844.19
         }
       ]
     },
@@ -42,11 +42,11 @@
           "odds": "9/2",
           "jockey": "Conor Smithers",
           "trainer": "E F Gallagher",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.02,
+          "bank": -844.21
         }
       ]
     },
@@ -66,11 +66,11 @@
           "odds": "9/2",
           "jockey": "J J Burke",
           "trainer": "James Owen",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.02,
+          "bank": -844.23
         }
       ]
     },
@@ -558,26 +558,26 @@
   "score": {
     "picks": 23,
     "races": 23,
-    "settled": 0,
+    "settled": 3,
     "won": 0,
-    "placed": 0,
+    "placed": 3,
     "lost": 0,
     "nr": 0,
-    "pending": 23
+    "pending": 20
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 23,
-    "bet_horses": 0,
+    "bet_horses": 3,
     "total_stake": 9.2
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 1.2,
+  "returned": 1.03,
+  "profit": -0.17,
   "bank": {
     "start": -844.06,
-    "end": -844.06,
+    "end": -844.23,
     "next_stake": 0.4,
     "ladder": [
       1,
@@ -587,6 +587,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -844.06
+    "season_end": -844.23
   }
 }
