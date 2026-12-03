@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03T17:01:12+0000",
+  "updated": "2026-12-03T17:31:06+0000",
   "races": [
     {
       "time": "11:30",
@@ -330,11 +330,11 @@
           "odds": "9/4",
           "jockey": "Marco Ghiani",
           "trainer": "T Kent",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 0.54,
+          "bank": -839.89
         }
       ]
     },
@@ -558,26 +558,26 @@
   "score": {
     "picks": 23,
     "races": 23,
-    "settled": 13,
-    "won": 5,
+    "settled": 14,
+    "won": 6,
     "placed": 5,
     "lost": 3,
     "nr": 0,
-    "pending": 10
+    "pending": 9
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 23,
-    "bet_horses": 13,
+    "bet_horses": 14,
     "total_stake": 9.2
   },
-  "staked": 5.2,
-  "returned": 8.83,
-  "profit": 3.63,
+  "staked": 5.6,
+  "returned": 9.77,
+  "profit": 4.17,
   "bank": {
     "start": -844.06,
-    "end": -840.43,
+    "end": -839.89,
     "next_stake": 0.4,
     "ladder": [
       1,
@@ -587,6 +587,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -840.43
+    "season_end": -839.89
   }
 }
