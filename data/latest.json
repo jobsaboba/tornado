@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "updated": "2026-12-03T17:31:06+0000",
+  "updated": "2026-12-03T18:01:12+0000",
   "races": [
     {
       "time": "11:30",
@@ -354,11 +354,11 @@
           "odds": "9/4",
           "jockey": "Dylan Hogan",
           "trainer": "P Morris",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 0.54,
+          "bank": -839.35
         }
       ]
     },
@@ -378,11 +378,11 @@
           "odds": "3/1",
           "jockey": "William Cox",
           "trainer": "G Nicholls",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.08,
+          "bank": -839.43
         }
       ]
     },
@@ -558,26 +558,26 @@
   "score": {
     "picks": 23,
     "races": 23,
-    "settled": 14,
-    "won": 6,
-    "placed": 5,
+    "settled": 16,
+    "won": 7,
+    "placed": 6,
     "lost": 3,
     "nr": 0,
-    "pending": 9
+    "pending": 7
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 23,
-    "bet_horses": 14,
+    "bet_horses": 16,
     "total_stake": 9.2
   },
-  "staked": 5.6,
-  "returned": 9.77,
-  "profit": 4.17,
+  "staked": 6.4,
+  "returned": 11.03,
+  "profit": 4.63,
   "bank": {
     "start": -844.06,
-    "end": -839.89,
+    "end": -839.43,
     "next_stake": 0.4,
     "ladder": [
       1,
@@ -587,6 +587,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -839.89
+    "season_end": -839.43
   }
 }
