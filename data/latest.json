@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T14:30:48+0000",
+  "updated": "2026-12-04T15:00:50+0000",
   "races": [
     {
       "time": "12:00",
@@ -186,11 +186,11 @@
           "odds": "8/1",
           "jockey": "Bryan Carver",
           "trainer": "D Summersby",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -841.98
         }
       ]
     },
@@ -210,11 +210,11 @@
           "odds": "9/2",
           "jockey": "Charlie Hammond",
           "trainer": "S Edmunds",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 1.08,
+          "bank": -840.9
         }
       ]
     },
@@ -234,11 +234,11 @@
           "odds": "5/1",
           "jockey": "Aiden Brookes",
           "trainer": "S G West",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -841.3
         }
       ]
     },
@@ -258,11 +258,11 @@
           "odds": "7/4",
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.13,
+          "bank": -841.43
         }
       ]
     },
@@ -654,26 +654,26 @@
   "score": {
     "picks": 27,
     "races": 27,
-    "settled": 7,
-    "won": 1,
-    "placed": 1,
-    "lost": 5,
+    "settled": 11,
+    "won": 2,
+    "placed": 2,
+    "lost": 7,
     "nr": 1,
-    "pending": 19
+    "pending": 15
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 27,
-    "bet_horses": 7,
+    "bet_horses": 11,
     "total_stake": 10.4
   },
-  "staked": 2.8,
-  "returned": 1.57,
-  "profit": -1.23,
+  "staked": 4.4,
+  "returned": 3.32,
+  "profit": -1.08,
   "bank": {
     "start": -840.35,
-    "end": -841.58,
+    "end": -841.43,
     "next_stake": 0.4,
     "ladder": [
       2,
@@ -681,6 +681,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -841.58
+    "season_end": -841.43
   }
 }
