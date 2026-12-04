@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T18:30:54+0000",
+  "updated": "2026-12-04T19:00:53+0000",
   "races": [
     {
       "time": "12:00",
@@ -546,11 +546,11 @@
           "odds": "9/2",
           "jockey": "Gavin Ryan",
           "trainer": "P J F Murphy",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -844.87
         }
       ]
     },
@@ -570,11 +570,11 @@
           "odds": "7/2",
           "jockey": "Joanna Mason",
           "trainer": "Mrs R Carr",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -845.27
         }
       ]
     },
@@ -654,26 +654,26 @@
   "score": {
     "picks": 27,
     "races": 27,
-    "settled": 22,
+    "settled": 24,
     "won": 3,
     "placed": 2,
-    "lost": 17,
+    "lost": 19,
     "nr": 1,
-    "pending": 4
+    "pending": 2
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 27,
-    "bet_horses": 22,
+    "bet_horses": 24,
     "total_stake": 10.4
   },
-  "staked": 8.8,
+  "staked": 9.6,
   "returned": 4.68,
-  "profit": -4.12,
+  "profit": -4.92,
   "bank": {
     "start": -840.35,
-    "end": -844.47,
+    "end": -845.27,
     "next_stake": 0.4,
     "ladder": [
       2,
@@ -681,6 +681,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -844.47
+    "season_end": -845.27
   }
 }
