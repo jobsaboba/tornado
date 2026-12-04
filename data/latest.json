@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T15:30:49+0000",
+  "updated": "2026-12-04T16:00:56+0000",
   "races": [
     {
       "time": "12:00",
@@ -330,11 +330,11 @@
           "odds": "5/2",
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -841.27
         }
       ]
     },
@@ -355,10 +355,10 @@
           "jockey": "Sean Houlihan",
           "trainer": "P Hobbs & J White",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -841.67
         }
       ]
     },
@@ -654,26 +654,26 @@
   "score": {
     "picks": 27,
     "races": 27,
-    "settled": 13,
+    "settled": 15,
     "won": 3,
     "placed": 2,
-    "lost": 8,
+    "lost": 10,
     "nr": 1,
-    "pending": 13
+    "pending": 11
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 27,
-    "bet_horses": 13,
+    "bet_horses": 15,
     "total_stake": 10.4
   },
-  "staked": 5.2,
+  "staked": 6.0,
   "returned": 4.68,
-  "profit": -0.52,
+  "profit": -1.32,
   "bank": {
     "start": -840.35,
-    "end": -840.87,
+    "end": -841.67,
     "next_stake": 0.4,
     "ladder": [
       2,
@@ -681,6 +681,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -840.87
+    "season_end": -841.67
   }
 }
