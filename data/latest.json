@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T17:00:57+0000",
+  "updated": "2026-12-04T17:30:54+0000",
   "races": [
     {
       "time": "12:00",
@@ -426,11 +426,11 @@
           "odds": "10/1",
           "jockey": "C Lee",
           "trainer": "H Palmer",
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -842.87
         }
       ]
     },
@@ -654,26 +654,26 @@
   "score": {
     "picks": 27,
     "races": 27,
-    "settled": 17,
+    "settled": 18,
     "won": 3,
     "placed": 2,
-    "lost": 12,
+    "lost": 13,
     "nr": 1,
-    "pending": 9
+    "pending": 8
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 27,
-    "bet_horses": 17,
+    "bet_horses": 18,
     "total_stake": 10.4
   },
-  "staked": 6.8,
+  "staked": 7.2,
   "returned": 4.68,
-  "profit": -2.12,
+  "profit": -2.52,
   "bank": {
     "start": -840.35,
-    "end": -842.47,
+    "end": -842.87,
     "next_stake": 0.4,
     "ladder": [
       2,
@@ -681,6 +681,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -842.47
+    "season_end": -842.87
   }
 }
