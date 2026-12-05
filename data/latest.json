@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T05:30:01+0000",
+  "updated": "2026-12-05T13:01:08+0000",
   "races": [
     {
       "time": "11:31",
@@ -18,11 +18,11 @@
           "odds": "7/4",
           "jockey": "Dylan Johnston",
           "trainer": "S Thomas",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -846.12
         }
       ]
     },
@@ -42,11 +42,11 @@
           "odds": "6/4",
           "jockey": "J J Slevin",
           "trainer": "J P O'Brien",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": 0.54,
+          "bank": -845.58
         }
       ]
     },
@@ -66,11 +66,11 @@
           "odds": "5/2",
           "jockey": "Dylan Johnston",
           "trainer": "J Tizzard",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": 0.9,
+          "bank": -844.68
         }
       ]
     },
@@ -90,11 +90,11 @@
           "odds": "2/1",
           "jockey": "Sean O'Keeffe",
           "trainer": "P Nolan",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -845.28
         }
       ]
     },
@@ -115,10 +115,10 @@
           "jockey": "Harry Atkins",
           "trainer": "D Skelton",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -845.88
         }
       ]
     },
@@ -138,11 +138,11 @@
           "odds": "7/1",
           "jockey": "S Bowen",
           "trainer": "Christian Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": 2.52,
+          "bank": -843.36
         }
       ]
     },
@@ -162,11 +162,11 @@
           "odds": "9/4",
           "jockey": "Ben Jones",
           "trainer": "Miss E C Lavelle",
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -843.96
         }
       ]
     },
@@ -186,11 +186,11 @@
           "odds": "5/4",
           "jockey": "Freddie Gordon",
           "trainer": "N J Henderson",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.22,
+          "bank": -844.18
         }
       ]
     },
@@ -211,8 +211,8 @@
           "jockey": "Jack Kennedy",
           "trainer": "G Elliott",
           "pos": 0,
-          "res": null,
-          "stake": 0.6,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -523,8 +523,8 @@
           "jockey": "Callum Pritchard",
           "trainer": "B Pauling",
           "pos": 0,
-          "res": null,
-          "stake": 0.6,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -691,8 +691,8 @@
           "jockey": "William Pyle",
           "trainer": "T D Barron",
           "pos": 0,
-          "res": null,
-          "stake": 0.6,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 0,
-    "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "nr": 0,
-    "pending": 32
+    "settled": 8,
+    "won": 3,
+    "placed": 1,
+    "lost": 4,
+    "nr": 3,
+    "pending": 21
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 32,
-    "bet_horses": 0,
-    "total_stake": 19.2
+    "bet_horses": 8,
+    "total_stake": 17.4
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 4.8,
+  "returned": 6.14,
+  "profit": 1.34,
   "bank": {
     "start": -845.52,
-    "end": -845.52,
+    "end": -844.18,
     "next_stake": 0.6,
     "ladder": [
       2,
@@ -802,6 +802,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -845.52
+    "season_end": -844.18
   }
 }
