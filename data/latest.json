@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T13:31:19+0000",
+  "updated": "2026-12-05T14:01:04+0000",
   "races": [
     {
       "time": "11:31",
@@ -307,10 +307,10 @@
           "jockey": "Jamie Brace",
           "trainer": "Miss R Curtis",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -844.4
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 11,
+    "settled": 12,
     "won": 4,
     "placed": 2,
-    "lost": 5,
+    "lost": 6,
     "nr": 3,
-    "pending": 18
+    "pending": 17
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 32,
-    "bet_horses": 11,
+    "bet_horses": 12,
     "total_stake": 17.4
   },
-  "staked": 6.6,
+  "staked": 7.2,
   "returned": 8.32,
-  "profit": 1.72,
+  "profit": 1.12,
   "bank": {
     "start": -845.52,
-    "end": -843.8,
+    "end": -844.4,
     "next_stake": 0.6,
     "ladder": [
       2,
@@ -802,6 +802,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -843.8
+    "season_end": -844.4
   }
 }
