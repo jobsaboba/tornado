@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T14:31:16+0000",
+  "updated": "2026-12-05T15:01:04+0000",
   "races": [
     {
       "time": "11:31",
@@ -354,11 +354,11 @@
           "odds": "4/1",
           "jockey": "Kielan Woods",
           "trainer": "J & S Quinn",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -844.1
         }
       ]
     },
@@ -378,11 +378,11 @@
           "odds": "5/2",
           "jockey": "Jack Kennedy",
           "trainer": "G Elliott",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.15,
+          "bank": -844.25
         }
       ]
     },
@@ -402,11 +402,11 @@
           "odds": "7/2",
           "jockey": "S Bowen",
           "trainer": "M Bowen",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -844.85
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 13,
+    "settled": 16,
     "won": 4,
-    "placed": 3,
-    "lost": 6,
+    "placed": 4,
+    "lost": 8,
     "nr": 3,
-    "pending": 16
+    "pending": 13
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 32,
-    "bet_horses": 13,
+    "bet_horses": 16,
     "total_stake": 17.4
   },
-  "staked": 7.8,
-  "returned": 9.82,
-  "profit": 2.02,
+  "staked": 9.6,
+  "returned": 10.27,
+  "profit": 0.67,
   "bank": {
     "start": -845.52,
-    "end": -843.5,
+    "end": -844.85,
     "next_stake": 0.6,
     "ladder": [
       2,
@@ -802,6 +802,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -843.5
+    "season_end": -844.85
   }
 }
