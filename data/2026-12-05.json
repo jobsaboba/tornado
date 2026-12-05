@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T16:01:09+0000",
+  "updated": "2026-12-05T16:31:11+0000",
   "races": [
     {
       "time": "11:31",
@@ -642,11 +642,11 @@
           "odds": "7/2",
           "jockey": "Jason Hart",
           "trainer": "J Candlish",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": 1.26,
+          "bank": -845.66
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 24,
-    "won": 5,
+    "settled": 25,
+    "won": 6,
     "placed": 7,
     "lost": 12,
     "nr": 3,
-    "pending": 5
+    "pending": 4
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 32,
-    "bet_horses": 24,
+    "bet_horses": 25,
     "total_stake": 17.4
   },
-  "staked": 14.4,
-  "returned": 13.0,
-  "profit": -1.4,
+  "staked": 15.0,
+  "returned": 14.86,
+  "profit": -0.14,
   "bank": {
     "start": -845.52,
-    "end": -846.92,
+    "end": -845.66,
     "next_stake": 0.6,
     "ladder": [
       2,
@@ -802,6 +802,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -846.92
+    "season_end": -845.66
   }
 }
