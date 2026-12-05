@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T13:01:08+0000",
+  "updated": "2026-12-05T13:31:19+0000",
   "races": [
     {
       "time": "11:31",
@@ -234,11 +234,11 @@
           "odds": "8/1",
           "jockey": "Sam Twiston-Davies",
           "trainer": "N & W Twiston-Davies",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -844.78
         }
       ]
     },
@@ -258,11 +258,11 @@
           "odds": "10/3",
           "jockey": "J J Burke",
           "trainer": "James Owen",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": 1.2,
+          "bank": -843.58
         }
       ]
     },
@@ -282,11 +282,11 @@
           "odds": "5/4",
           "jockey": "Rex Dingle",
           "trainer": "R Stephens",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.22,
+          "bank": -843.8
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 8,
-    "won": 3,
-    "placed": 1,
-    "lost": 4,
+    "settled": 11,
+    "won": 4,
+    "placed": 2,
+    "lost": 5,
     "nr": 3,
-    "pending": 21
+    "pending": 18
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 32,
-    "bet_horses": 8,
+    "bet_horses": 11,
     "total_stake": 17.4
   },
-  "staked": 4.8,
-  "returned": 6.14,
-  "profit": 1.34,
+  "staked": 6.6,
+  "returned": 8.32,
+  "profit": 1.72,
   "bank": {
     "start": -845.52,
-    "end": -844.18,
+    "end": -843.8,
     "next_stake": 0.6,
     "ladder": [
       2,
@@ -802,6 +802,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -844.18
+    "season_end": -843.8
   }
 }
