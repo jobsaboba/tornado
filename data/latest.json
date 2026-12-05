@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T15:31:08+0000",
+  "updated": "2026-12-05T16:01:09+0000",
   "races": [
     {
       "time": "11:31",
@@ -570,11 +570,11 @@
           "odds": "10/3",
           "jockey": "Freddie Gingell",
           "trainer": "J Tizzard",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.1,
+          "bank": -845.72
         }
       ]
     },
@@ -595,10 +595,10 @@
           "jockey": "Ned Fox",
           "trainer": "Miss V Williams",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -846.32
         }
       ]
     },
@@ -618,11 +618,11 @@
           "odds": "9/4",
           "jockey": "Mr H C Swan",
           "trainer": "G Elliott",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -846.92
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 21,
+    "settled": 24,
     "won": 5,
-    "placed": 6,
-    "lost": 10,
+    "placed": 7,
+    "lost": 12,
     "nr": 3,
-    "pending": 8
+    "pending": 5
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 32,
-    "bet_horses": 21,
+    "bet_horses": 24,
     "total_stake": 17.4
   },
-  "staked": 12.6,
-  "returned": 12.5,
-  "profit": -0.1,
+  "staked": 14.4,
+  "returned": 13.0,
+  "profit": -1.4,
   "bank": {
     "start": -845.52,
-    "end": -845.62,
+    "end": -846.92,
     "next_stake": 0.6,
     "ladder": [
       2,
@@ -802,6 +802,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -845.62
+    "season_end": -846.92
   }
 }
