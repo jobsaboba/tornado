@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated": "2026-12-06T13:31:08+0000",
+  "updated": "2026-12-06T14:01:00+0000",
   "races": [
     {
       "time": "12:05",
@@ -186,11 +186,11 @@
           "odds": "6/4",
           "jockey": "Jack Kennedy",
           "trainer": "G Elliott",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.28,
+          "bank": -847.58
         }
       ]
     },
@@ -211,10 +211,10 @@
           "jockey": "P W Wadge",
           "trainer": "L Russell & M Scudamore",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -848.38
         }
       ]
     },
@@ -234,11 +234,11 @@
           "odds": "7/2",
           "jockey": "Finn Lambert",
           "trainer": "T Ellis",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.12,
+          "bank": -848.5
         }
       ]
     },
@@ -366,26 +366,26 @@
   "score": {
     "picks": 15,
     "races": 15,
-    "settled": 7,
+    "settled": 10,
     "won": 1,
-    "placed": 5,
-    "lost": 1,
+    "placed": 7,
+    "lost": 2,
     "nr": 0,
-    "pending": 8
+    "pending": 5
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 15,
-    "bet_horses": 7,
+    "bet_horses": 10,
     "total_stake": 12.0
   },
-  "staked": 5.6,
-  "returned": 5.04,
-  "profit": -0.56,
+  "staked": 8.0,
+  "returned": 6.24,
+  "profit": -1.76,
   "bank": {
     "start": -846.74,
-    "end": -847.3,
+    "end": -848.5,
     "next_stake": 0.8,
     "ladder": [
       2,
@@ -395,6 +395,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -847.3
+    "season_end": -848.5
   }
 }
