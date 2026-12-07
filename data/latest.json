@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "updated": "2026-12-07T14:01:15+0000",
+  "updated": "2026-12-07T14:31:08+0000",
   "races": [
     {
       "time": "12:07",
@@ -186,11 +186,11 @@
           "odds": "10/1",
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -846.78
         }
       ]
     },
@@ -210,11 +210,11 @@
           "odds": "7/2",
           "jockey": "Freddie Gordon",
           "trainer": "C Gordon",
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": -0.6,
+          "bank": -847.38
         }
       ]
     },
@@ -534,26 +534,26 @@
   "score": {
     "picks": 22,
     "races": 22,
-    "settled": 7,
+    "settled": 9,
     "won": 3,
     "placed": 2,
-    "lost": 2,
+    "lost": 4,
     "nr": 0,
-    "pending": 15
+    "pending": 13
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 22,
-    "bet_horses": 7,
+    "bet_horses": 9,
     "total_stake": 13.2
   },
-  "staked": 4.2,
+  "staked": 5.4,
   "returned": 4.0,
-  "profit": -0.2,
+  "profit": -1.4,
   "bank": {
     "start": -845.98,
-    "end": -846.18,
+    "end": -847.38,
     "next_stake": 0.6,
     "ladder": [
       2,
@@ -561,6 +561,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -846.18
+    "season_end": -847.38
   }
 }
