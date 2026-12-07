@@ -1,390 +1,558 @@
 {
-  "date": "2026-12-06",
-  "updated": "2026-12-06T16:01:03+0000",
+  "date": "2026-12-07",
+  "updated": "2026-12-07T05:30:01+0000",
   "races": [
     {
-      "time": "12:05",
-      "meeting": "Kelso",
-      "name": "Alan Clarkson Big Birthday Celebration 'National Hunt' Maiden Hurdle (GBB Race)",
+      "time": "12:07",
+      "meeting": "Lingfield",
+      "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 1)",
       "class": "4",
-      "distance": "2m 51y",
-      "going": "Good to soft-good in places (prec inspection 8am)",
-      "runners": 14,
+      "distance": "1m 1y",
+      "going": "Standard",
+      "runners": 10,
       "picks": [
         {
           "rank": 1,
-          "horse": "Attin",
+          "horse": "Bet You Can't",
           "stars": 5,
-          "odds": "10/11",
-          "jockey": "Danny McMenamin",
-          "trainer": "N G Richards",
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.33,
-          "bank": -847.07
+          "odds": "6/4",
+          "jockey": "Shane Foley",
+          "trainer": "G Boughey",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
       "time": "12:25",
-      "meeting": "Cork",
-      "name": "BAR 1 Betting Maiden Hurdle (Div 1)",
-      "class": "",
-      "distance": "2m 1f 75y",
-      "going": "Yielding to soft-yielding in places",
-      "runners": 23,
+      "meeting": "Ffos Las",
+      "name": "Diplomat Hotel Llanelli Novices' Hurdle (GBB Race) (Div 1)",
+      "class": "4",
+      "distance": "1m 7f 182y",
+      "going": "Good to soft-soft in places",
+      "runners": 12,
       "picks": [
         {
           "rank": 1,
-          "horse": "Bon Bon Fizz",
+          "horse": "Kaiser Ball",
           "stars": 5,
-          "odds": "15/8",
-          "jockey": "Jack Kennedy",
-          "trainer": "G Elliott",
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.25,
-          "bank": -847.32
+          "odds": "8/11",
+          "jockey": "Harry Skelton",
+          "trainer": "D Skelton",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
-      "time": "12:35",
-      "meeting": "Kelso",
-      "name": "EBF Mares' 'National Hunt' Novices' Hurdle (GBB Race)",
+      "time": "12:37",
+      "meeting": "Lingfield",
+      "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 2)",
       "class": "4",
-      "distance": "2m 4f 189y",
-      "going": "Good to soft-good in places (prec inspection 8am)",
-      "runners": 11,
+      "distance": "1m 1y",
+      "going": "Standard",
+      "runners": 9,
       "picks": [
         {
           "rank": 1,
-          "horse": "Double Annie",
+          "horse": "Jahami",
           "stars": 5,
-          "odds": "11/4",
-          "jockey": "Jack Power",
-          "trainer": "L Russell & M Scudamore",
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 0.8,
-          "profit": -0.8,
-          "bank": -848.12
+          "odds": "10/11",
+          "jockey": "S D Bowen",
+          "trainer": "R Varian",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
       "time": "12:45",
-      "meeting": "Huntingdon",
-      "name": "Sky Bet Build A Bet Maiden Hurdle (GBB Race)",
+      "meeting": "Musselburgh",
+      "name": "Download The BetGoodwin Betting App Maiden Hurdle (GBB Race)",
       "class": "4",
-      "distance": "2m 4f 145y",
-      "going": "Good-good to soft in places",
-      "runners": 9,
+      "distance": "2m 3f 171y",
+      "going": "Good to soft",
+      "runners": 8,
       "picks": [
         {
           "rank": 1,
-          "horse": "Moments Away",
+          "horse": "Ballydine Boy",
           "stars": 5,
-          "odds": "9/4",
-          "jockey": "Freddie Keighley",
-          "trainer": "M Keighley",
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.22,
-          "bank": -848.34
+          "odds": "11/10",
+          "jockey": "K Brogan",
+          "trainer": "O Murphy",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
       "time": "12:55",
-      "meeting": "Cork",
-      "name": "BAR 1 Betting Maiden Hurdle (Div 2)",
-      "class": "",
-      "distance": "2m 1f 75y",
-      "going": "Yielding to soft-yielding in places",
-      "runners": 23,
-      "picks": [
-        {
-          "rank": 1,
-          "horse": "Broadway Ted",
-          "stars": 5,
-          "odds": "6/4",
-          "jockey": "Jack Kennedy",
-          "trainer": "G Elliott",
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.28,
-          "bank": -848.62
-        }
-      ]
-    },
-    {
-      "time": "13:10",
-      "meeting": "Kelso",
-      "name": "CSY Architects Handicap Hurdle",
+      "meeting": "Ffos Las",
+      "name": "Diplomat Hotel Llanelli Novices' Hurdle (GBB Race) (Div 2)",
       "class": "4",
-      "distance": "2m 6f 151y",
-      "going": "Good to soft-good in places (prec inspection 8am)",
-      "runners": 16,
+      "distance": "1m 7f 182y",
+      "going": "Good to soft-soft in places",
+      "runners": 12,
       "picks": [
         {
           "rank": 1,
-          "horse": "Monaco Rules",
+          "horse": "Presley",
           "stars": 5,
-          "odds": "14/1",
-          "jockey": "C O'Farrell",
-          "trainer": "Micky Hammond",
-          "pos": 4,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": 0.72,
-          "bank": -847.9
-        }
-      ]
-    },
-    {
-      "time": "13:18",
-      "meeting": "Huntingdon",
-      "name": "Sky Bet Acca Freeze Novices' Hurdle (GBB Race)",
-      "class": "4",
-      "distance": "1m 7f 171y",
-      "going": "Good-good to soft in places",
-      "runners": 16,
-      "picks": [
-        {
-          "rank": 1,
-          "horse": "Forthfactor",
-          "stars": 5,
-          "odds": "5/4",
+          "odds": "11/10",
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.8,
-          "profit": 0.6,
-          "bank": -847.3
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:15",
+      "meeting": "Musselburgh",
+      "name": "BetGoodwin Best Odds Guaranteed Novices' Limited Handicap Hurdle",
+      "class": "5",
+      "distance": "1m 7f 124y",
+      "going": "Good to soft",
+      "runners": 13,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Junkyard Dog",
+          "stars": 5,
+          "odds": "6/1",
+          "jockey": "B S Hughes",
+          "trainer": "I Jardine",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
       "time": "13:25",
-      "meeting": "Cork",
-      "name": "Joe Buckley Construction Stayers Novice Hurdle (Grade 3)",
-      "class": "1",
-      "distance": "3m 80y",
-      "going": "Yielding to soft-yielding in places",
+      "meeting": "Ffos Las",
+      "name": "Turf Services EBF 'National Hunt' Maiden Hurdle (GBB Race)",
+      "class": "4",
+      "distance": "2m 4f",
+      "going": "Good to soft-soft in places",
+      "runners": 16,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Minella Premier",
+          "stars": 5,
+          "odds": "13/8",
+          "jockey": "Jonjo O'Neill Jr.",
+          "trainer": "J & A O'Neill",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:55",
+      "meeting": "Ffos Las",
+      "name": "Adept GRP Cabinets Mares' Handicap Chase (GBB Race)",
+      "class": "4",
+      "distance": "2m 7f 177y",
+      "going": "Good to soft-soft in places",
       "runners": 9,
       "picks": [
         {
           "rank": 1,
-          "horse": "Theflyingking",
+          "horse": "Twistthenightaway",
           "stars": 5,
-          "odds": "6/4",
-          "jockey": "Jack Kennedy",
-          "trainer": "G Elliott",
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.28,
-          "bank": -847.58
-        }
-      ]
-    },
-    {
-      "time": "13:40",
-      "meeting": "Kelso",
-      "name": "Bruce Farms Scottish Borders National Handicap Chase (GBB Race)",
-      "class": "3",
-      "distance": "4m 90y",
-      "going": "Good to soft-good in places (prec inspection 8am)",
-      "runners": 10,
-      "picks": [
-        {
-          "rank": 1,
-          "horse": "Whistle Stop Tour",
-          "stars": 5,
-          "odds": "7/1",
-          "jockey": "P W Wadge",
-          "trainer": "L Russell & M Scudamore",
+          "odds": "10/1",
+          "jockey": "Harry Skelton",
+          "trainer": "D Skelton",
           "pos": 0,
-          "res": "LOSE",
-          "stake": 0.8,
-          "profit": -0.8,
-          "bank": -848.38
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
-      "time": "13:48",
-      "meeting": "Huntingdon",
-      "name": "Sky Bet Extra Places Handicap Chase (GBB Race)",
-      "class": "4",
-      "distance": "2m 7f 129y",
-      "going": "Good-good to soft in places",
-      "runners": 11,
+      "time": "14:15",
+      "meeting": "Musselburgh",
+      "name": "BetGoodwin Money Back Nose Losers Handicap Hurdle",
+      "class": "5",
+      "distance": "2m 7f 180y",
+      "going": "Good to soft",
+      "runners": 14,
       "picks": [
         {
           "rank": 1,
-          "horse": "Mr Mcwhinny",
+          "horse": "Local Derby",
           "stars": 5,
           "odds": "7/2",
-          "jockey": "Finn Lambert",
-          "trainer": "T Ellis",
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.12,
-          "bank": -848.5
+          "jockey": "Freddie Gordon",
+          "trainer": "C Gordon",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
-      "time": "14:10",
-      "meeting": "Kelso",
-      "name": "Tradesmen's Plate Handicap Hurdle (Premier Handicap) (GBB Race)",
-      "class": "1",
-      "distance": "2m 4f 189y",
-      "going": "Good to soft-good in places (prec inspection 8am)",
-      "runners": 11,
-      "picks": [
-        {
-          "rank": 1,
-          "horse": "Norman Fletcher",
-          "stars": 5,
-          "odds": "7/2",
-          "jockey": "Jamie Brace",
-          "trainer": "N & W Twiston-Davies",
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.12,
-          "bank": -848.62
-        }
-      ]
-    },
-    {
-      "time": "15:08",
-      "meeting": "Cork",
-      "name": "BAR 1 Betting Handicap Hurdle",
-      "class": "",
+      "time": "14:25",
+      "meeting": "Ffos Las",
+      "name": "3As Leisure Novices' Limited Handicap Hurdle",
+      "class": "5",
       "distance": "2m 4f",
-      "going": "Yielding to soft-yielding in places",
-      "runners": 27,
+      "going": "Good to soft-soft in places",
+      "runners": 15,
       "picks": [
         {
           "rank": 1,
-          "horse": "Harty Cup",
+          "horse": "For Old Times Sake",
           "stars": 5,
-          "odds": "8/1",
-          "jockey": "Mark Walsh",
-          "trainer": "R Tyner",
-          "pos": 1,
-          "res": "WIN",
-          "stake": 0.8,
-          "profit": 3.84,
-          "bank": -844.78
+          "odds": "5/2",
+          "jockey": "Harry Cobden",
+          "trainer": "N P Mulholland",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "14:37",
+      "meeting": "Lingfield",
+      "name": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "distance": "6f 1y",
+      "going": "Standard",
+      "runners": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Twilight Madness",
+          "stars": 5,
+          "odds": "10/1",
+          "jockey": "Alistair Rawlinson",
+          "trainer": "S Hodgson",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "14:45",
+      "meeting": "Musselburgh",
+      "name": "BetGoodwin The Traditional British Bookmaker Handicap Chase",
+      "class": "5",
+      "distance": "2m 7f 138y",
+      "going": "Good to soft",
+      "runners": 14,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Wearelongterm",
+          "stars": 5,
+          "odds": "4/1",
+          "jockey": "B S Hughes",
+          "trainer": "Mrs Dianne Sayer",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "14:55",
+      "meeting": "Ffos Las",
+      "name": "Barry Murphy Racing Handicap Chase (GBB Race)",
+      "class": "4",
+      "distance": "3m 1f 60y",
+      "going": "Good to soft-soft in places",
+      "runners": 14,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Nambiti",
+          "stars": 5,
+          "odds": "20/1",
+          "jockey": "Ned Fox",
+          "trainer": "Miss V Williams",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
       "time": "15:15",
-      "meeting": "Kelso",
-      "name": "Tamdhu Richard Landale Handicap Chase (GBB Race)",
-      "class": "2",
-      "distance": "2m 1f 14y",
-      "going": "Good to soft-good in places (prec inspection 8am)",
-      "runners": 8,
+      "meeting": "Musselburgh",
+      "name": "Bet Clever BetGoodwin Handicap Hurdle",
+      "class": "5",
+      "distance": "2m 3f 171y",
+      "going": "Good to soft",
+      "runners": 12,
       "picks": [
         {
           "rank": 1,
-          "horse": "Hold The Serve",
+          "horse": "Half Track",
           "stars": 5,
-          "odds": "10/3",
-          "jockey": "S Bowen",
-          "trainer": "O Murphy",
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.13,
-          "bank": -844.91
+          "odds": "7/1",
+          "jockey": "Bruce Lynn",
+          "trainer": "N W Alexander",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     },
     {
-      "time": "15:30",
-      "meeting": "Huntingdon",
-      "name": "Sky Bet, For The Fans Henrietta Knight Mares' Open NH Flat Race (Listed) (GBB Race)",
-      "class": "1",
-      "distance": "1m 7f 171y",
-      "going": "Good-good to soft in places",
+      "time": "15:25",
+      "meeting": "Ffos Las",
+      "name": "Golwg Gwendraeth Open NH Flat Race (GBB Race)",
+      "class": "5",
+      "distance": "1m 7f 182y",
+      "going": "Good to soft-soft in places",
+      "runners": 15,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Road To Destiny",
+          "stars": 5,
+          "odds": "7/2",
+          "jockey": "Sam Twiston-Davies",
+          "trainer": "P F Nicholls",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "17:00",
+      "meeting": "Wolverhampton",
+      "name": "AWC 1M Bonus Nursery",
+      "class": "6",
+      "distance": "1m 142y",
+      "going": "Standard",
+      "runners": 13,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Eagle Storm",
+          "stars": 5,
+          "odds": "6/4",
+          "jockey": "Harry Vigors",
+          "trainer": "J Candlish",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Wolverhampton",
+      "name": "All Weather Championship 'Confined' Maiden Fillies' Stakes (GBB Race)",
+      "class": "3",
+      "distance": "7f 36y",
+      "going": "Standard",
+      "runners": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Ambience",
+          "stars": 5,
+          "odds": "11/4",
+          "jockey": "Rowan Scott",
+          "trainer": "K P De Foy",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "name": "Season 14 Finals Day - Newcastle 26th March 2027 Handicap",
+      "class": "5",
+      "distance": "7f 36y",
+      "going": "Standard",
+      "runners": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Red Hat Eagle",
+          "stars": 5,
+          "odds": "6/1",
+          "jockey": "K Stott",
+          "trainer": "M Appleby",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Wolverhampton",
+      "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+      "class": "2",
+      "distance": "2m 120y",
+      "going": "Standard",
+      "runners": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Affettuoso",
+          "stars": 5,
+          "odds": "6/1",
+          "jockey": "K Stott",
+          "trainer": "D O'Meara",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite Built Different Handicap",
+      "class": "3",
+      "distance": "6f 20y",
+      "going": "Standard",
+      "runners": 9,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Alfa Kellenic",
+          "stars": 5,
+          "odds": "13/2",
+          "jockey": "Joe Leavy",
+          "trainer": "I Furtado",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "meeting": "Wolverhampton",
+      "name": "AWC Season 14 Handicap",
+      "class": "6",
+      "distance": "1m 142y",
+      "going": "Standard",
+      "runners": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Karakula Dancer",
+          "stars": 5,
+          "odds": "11/4",
+          "jockey": "Alice Bond",
+          "trainer": "Martin Dunne",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "distance": "1m 4f 51y",
+      "going": "Standard",
       "runners": 11,
       "picks": [
         {
           "rank": 1,
-          "horse": "Soleretta",
+          "horse": "Arouse",
           "stars": 5,
-          "odds": "13/8",
-          "jockey": "Harry Skelton",
-          "trainer": "D Skelton",
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 0.8,
-          "profit": -0.27,
-          "bank": -845.18
-        }
-      ]
-    },
-    {
-      "time": "15:38",
-      "meeting": "Cork",
-      "name": "BAR 1 Betting Novice Handicap Hurdle (0-100)",
-      "class": "",
-      "distance": "2m 4f",
-      "going": "Yielding to soft-yielding in places",
-      "runners": 27,
-      "picks": [
-        {
-          "rank": 1,
-          "horse": "Howyasox",
-          "stars": 5,
-          "odds": "12/1",
-          "jockey": "Mr S P Queally",
-          "trainer": "J Queally",
-          "pos": 11,
-          "res": "LOSE",
-          "stake": 0.8,
-          "profit": -0.8,
-          "bank": -845.98
+          "odds": "8/1",
+          "jockey": "Callum Shepherd",
+          "trainer": "D M Simcock",
+          "pos": 0,
+          "res": null,
+          "stake": 0.6,
+          "profit": null,
+          "bank": null
         }
       ]
     }
   ],
   "score": {
-    "picks": 15,
-    "races": 15,
-    "settled": 15,
-    "won": 2,
-    "placed": 10,
-    "lost": 3,
+    "picks": 22,
+    "races": 22,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
     "nr": 0,
-    "pending": 0
+    "pending": 22
   },
   "day": {
-    "bet": 0.8,
-    "units": 8,
-    "horses": 15,
-    "bet_horses": 15,
-    "total_stake": 12.0
+    "bet": 0.6,
+    "units": 6,
+    "horses": 22,
+    "bet_horses": 0,
+    "total_stake": 13.2
   },
-  "staked": 12.0,
-  "returned": 12.76,
-  "profit": 0.76,
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
   "bank": {
-    "start": -846.74,
+    "start": -845.98,
     "end": -845.98,
     "next_stake": 0.6,
     "ladder": [
