@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T16:31:12+0000",
+  "updated": "2026-12-08T17:01:18+0000",
   "races": [
     {
       "time": "12:30",
@@ -330,11 +330,11 @@
           "odds": "5/4",
           "jockey": "Joey Haynes",
           "trainer": "C Banham",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.11,
+          "bank": -845.64
         }
       ]
     },
@@ -582,26 +582,26 @@
   "score": {
     "picks": 24,
     "races": 24,
-    "settled": 12,
+    "settled": 13,
     "won": 5,
-    "placed": 1,
+    "placed": 2,
     "lost": 6,
     "nr": 3,
-    "pending": 9
+    "pending": 8
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 24,
-    "bet_horses": 12,
+    "bet_horses": 13,
     "total_stake": 6.3
   },
-  "staked": 3.6,
-  "returned": 3.41,
-  "profit": -0.19,
+  "staked": 3.9,
+  "returned": 3.6,
+  "profit": -0.3,
   "bank": {
     "start": -845.34,
-    "end": -845.53,
+    "end": -845.64,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -610,6 +610,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -845.53
+    "season_end": -845.64
   }
 }
