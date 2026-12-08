@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T14:31:11+0000",
+  "updated": "2026-12-08T15:01:17+0000",
   "races": [
     {
       "time": "12:30",
@@ -186,11 +186,11 @@
           "odds": "4/1",
           "jockey": "Darragh O'Sullivan",
           "trainer": "A W Carroll",
-          "pos": 0,
-          "res": null,
+          "pos": 10,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -844.58
         }
       ]
     },
@@ -211,10 +211,10 @@
           "jockey": "Philip Donovan",
           "trainer": "D Collins",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -844.88
         }
       ]
     },
@@ -582,26 +582,26 @@
   "score": {
     "picks": 24,
     "races": 24,
-    "settled": 6,
+    "settled": 8,
     "won": 4,
     "placed": 1,
-    "lost": 1,
+    "lost": 3,
     "nr": 3,
-    "pending": 15
+    "pending": 13
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 24,
-    "bet_horses": 6,
+    "bet_horses": 8,
     "total_stake": 6.3
   },
-  "staked": 1.8,
+  "staked": 2.4,
   "returned": 2.86,
-  "profit": 1.06,
+  "profit": 0.46,
   "bank": {
     "start": -845.34,
-    "end": -844.28,
+    "end": -844.88,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -610,6 +610,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -844.28
+    "season_end": -844.88
   }
 }
