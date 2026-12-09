@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-09T14:31:20+0000",
+  "updated": "2026-12-09T15:01:19+0000",
   "races": [
     {
       "time": "11:54",
@@ -234,11 +234,11 @@
           "odds": "9/4",
           "jockey": "David Bass",
           "trainer": "M Comley",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -846.59
         }
       ]
     },
@@ -258,11 +258,11 @@
           "odds": "3/1",
           "jockey": "Tom Kiely-Marshall",
           "trainer": "M Appleby",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.08,
+          "bank": -846.67
         }
       ]
     },
@@ -726,26 +726,26 @@
   "score": {
     "picks": 30,
     "races": 30,
-    "settled": 9,
+    "settled": 11,
     "won": 1,
-    "placed": 5,
-    "lost": 3,
+    "placed": 6,
+    "lost": 4,
     "nr": 2,
-    "pending": 19
+    "pending": 17
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 30,
-    "bet_horses": 9,
+    "bet_horses": 11,
     "total_stake": 11.2
   },
-  "staked": 3.6,
-  "returned": 2.84,
-  "profit": -0.76,
+  "staked": 4.4,
+  "returned": 3.16,
+  "profit": -1.24,
   "bank": {
     "start": -845.43,
-    "end": -846.19,
+    "end": -846.67,
     "next_stake": 0.4,
     "ladder": [
       1,
@@ -755,6 +755,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -846.19
+    "season_end": -846.67
   }
 }
