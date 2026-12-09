@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-09T15:01:19+0000",
+  "updated": "2026-12-09T15:31:39+0000",
   "races": [
     {
       "time": "11:54",
@@ -282,11 +282,11 @@
           "odds": "11/10",
           "jockey": "Erin Dunseath",
           "trainer": "N C Kelly",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.16,
+          "bank": -846.83
         }
       ]
     },
@@ -306,11 +306,11 @@
           "odds": "4/1",
           "jockey": "Ryan Mania",
           "trainer": "A Nicol",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.04,
+          "bank": -846.87
         }
       ]
     },
@@ -726,26 +726,26 @@
   "score": {
     "picks": 30,
     "races": 30,
-    "settled": 11,
+    "settled": 13,
     "won": 1,
-    "placed": 6,
+    "placed": 8,
     "lost": 4,
     "nr": 2,
-    "pending": 17
+    "pending": 15
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 30,
-    "bet_horses": 11,
+    "bet_horses": 13,
     "total_stake": 11.2
   },
-  "staked": 4.4,
-  "returned": 3.16,
-  "profit": -1.24,
+  "staked": 5.2,
+  "returned": 3.76,
+  "profit": -1.44,
   "bank": {
     "start": -845.43,
-    "end": -846.67,
+    "end": -846.87,
     "next_stake": 0.4,
     "ladder": [
       1,
@@ -755,6 +755,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -846.67
+    "season_end": -846.87
   }
 }
