@@ -3,13 +3,13 @@
     "picks": 1347,
     "races": 1342,
     "days": 170,
-    "won": 322,
+    "won": 323,
     "placed": 375,
-    "lost": 588,
+    "lost": 590,
     "nr": 45,
-    "pending": 17,
-    "staked": 791834.4,
-    "returned": 790976.43,
+    "pending": 14,
+    "staked": 791835.9,
+    "returned": 790977.93,
     "profit": -857.97,
     "roi": -0.1,
     "bank_start": 10.0,
@@ -34,5 +34,5 @@
     "profit": 58317.84,
     "picks": 2
   },
-  "updated": "2026-12-10T13:01:29+0000"
+  "updated": "2026-12-10T13:31:22+0000"
 }
