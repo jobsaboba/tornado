@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-12T15:01:14+0000",
+  "updated": "2026-12-12T15:31:12+0000",
   "races": [
     {
       "time": "11:30",
@@ -450,11 +450,11 @@
           "odds": "8/1",
           "jockey": "Tom Cannon",
           "trainer": "N J Gifford",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": 0.96,
+          "bank": -847.64
         }
       ]
     },
@@ -474,11 +474,11 @@
           "odds": "5/1",
           "jockey": "Lauren Young",
           "trainer": "J S Goldie",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.2,
+          "bank": -847.84
         }
       ]
     },
@@ -523,10 +523,10 @@
           "jockey": "Mr P W Mullins",
           "trainer": "W P Mullins",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.2,
+          "bank": -848.04
         }
       ]
     },
@@ -822,32 +822,32 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 15,
-    "won": 1,
+    "settled": 18,
+    "won": 2,
     "placed": 5,
-    "lost": 9,
+    "lost": 11,
     "nr": 4,
-    "pending": 15
+    "pending": 12
   },
   "day": {
     "bet": 0.2,
     "units": 2,
     "horses": 34,
-    "bet_horses": 15,
+    "bet_horses": 18,
     "total_stake": 6.0
   },
-  "staked": 3.0,
-  "returned": 1.28,
-  "profit": -1.72,
+  "staked": 3.6,
+  "returned": 2.44,
+  "profit": -1.16,
   "bank": {
     "start": -846.88,
-    "end": -848.6,
+    "end": -848.04,
     "next_stake": 0.2,
     "ladder": [
       2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -848.6
+    "season_end": -848.04
   }
 }
