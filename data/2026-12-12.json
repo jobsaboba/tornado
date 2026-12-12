@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "updated": "2026-12-12T14:31:16+0000",
+  "updated": "2026-12-12T15:01:14+0000",
   "races": [
     {
       "time": "11:30",
@@ -378,11 +378,11 @@
           "odds": "6/4",
           "jockey": "Adam Wedge",
           "trainer": "Miss E C Lavelle",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.07,
+          "bank": -848.4
         }
       ]
     },
@@ -427,10 +427,10 @@
           "jockey": "Alex Harvey",
           "trainer": "J C McConnell",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.2,
+          "bank": -848.6
         }
       ]
     },
@@ -822,32 +822,32 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 13,
+    "settled": 15,
     "won": 1,
-    "placed": 4,
-    "lost": 8,
+    "placed": 5,
+    "lost": 9,
     "nr": 4,
-    "pending": 17
+    "pending": 15
   },
   "day": {
     "bet": 0.2,
     "units": 2,
     "horses": 34,
-    "bet_horses": 13,
+    "bet_horses": 15,
     "total_stake": 6.0
   },
-  "staked": 2.6,
-  "returned": 1.15,
-  "profit": -1.45,
+  "staked": 3.0,
+  "returned": 1.28,
+  "profit": -1.72,
   "bank": {
     "start": -846.88,
-    "end": -848.33,
+    "end": -848.6,
     "next_stake": 0.2,
     "ladder": [
       2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -848.33
+    "season_end": -848.6
   }
 }
