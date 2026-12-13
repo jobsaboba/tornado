@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated": "2026-12-13T13:30:42+0000",
+  "updated": "2026-12-13T14:00:42+0000",
   "races": [
     {
       "time": "12:02",
@@ -186,11 +186,11 @@
           "odds": "4/7",
           "jockey": "G Sheehan",
           "trainer": "Jamie Snowden",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 0.14,
+          "bank": -849.03
         }
       ]
     },
@@ -390,26 +390,26 @@
   "score": {
     "picks": 16,
     "races": 16,
-    "settled": 7,
-    "won": 2,
+    "settled": 8,
+    "won": 3,
     "placed": 1,
     "lost": 4,
     "nr": 1,
-    "pending": 8
+    "pending": 7
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 16,
-    "bet_horses": 7,
+    "bet_horses": 8,
     "total_stake": 6.0
   },
-  "staked": 2.8,
-  "returned": 3.15,
-  "profit": 0.35,
+  "staked": 3.2,
+  "returned": 3.69,
+  "profit": 0.49,
   "bank": {
     "start": -849.52,
-    "end": -849.17,
+    "end": -849.03,
     "next_stake": 0.4,
     "ladder": [
       2,
@@ -417,6 +417,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -849.17
+    "season_end": -849.03
   }
 }
