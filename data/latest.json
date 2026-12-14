@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "updated": "2026-12-14T15:31:03+0000",
+  "updated": "2026-12-14T16:01:14+0000",
   "races": [
     {
       "time": "11:50",
@@ -402,11 +402,11 @@
           "odds": "5/1",
           "jockey": "Bryan Carver",
           "trainer": "H Fry",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": 0.0,
+          "bank": -850.75
         }
       ]
     },
@@ -558,22 +558,22 @@
   "score": {
     "picks": 23,
     "races": 23,
-    "settled": 15,
+    "settled": 16,
     "won": 4,
-    "placed": 5,
+    "placed": 6,
     "lost": 6,
     "nr": 1,
-    "pending": 7
+    "pending": 6
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 23,
-    "bet_horses": 15,
+    "bet_horses": 16,
     "total_stake": 13.2
   },
-  "staked": 9.0,
-  "returned": 8.18,
+  "staked": 9.6,
+  "returned": 8.78,
   "profit": -0.82,
   "bank": {
     "start": -849.93,
