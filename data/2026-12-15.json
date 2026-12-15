@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-15",
+  "updated": "2026-12-15T05:30:02+0000",
+  "races": [
+    {
+      "time": "17:00",
+      "meeting": "Wolverhampton",
+      "name": "AWC Finals Day - Newcastle 26th March EBF Novice Stakes (GBB Race)",
+      "class": "4",
+      "distance": "1m 142y",
+      "going": "Standard",
+      "runners": 11,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Galactic Force",
+          "stars": 5,
+          "odds": "5/4",
+          "jockey": "Harry Davies",
+          "trainer": "S Crisford",
+          "pos": 0,
+          "res": null,
+          "stake": 0.8,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Wolverhampton",
+      "name": "AWC Season 14 EBF Fillies' Restricted Novice Stakes (GBB Race)",
+      "class": "4",
+      "distance": "7f 36y",
+      "going": "Standard",
+      "runners": 8,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Aintnostoppinusnow",
+          "stars": 5,
+          "odds": "9/4",
+          "jockey": "Laura Pearson",
+          "trainer": "D Loughnane",
+          "pos": 0,
+          "res": null,
+          "stake": 0.8,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Wolverhampton",
+      "name": "AW Trials Day - Lingfield 2nd January Handicap",
+      "class": "5",
+      "distance": "7f 36y",
+      "going": "Standard",
+      "runners": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Get An Attitude",
+          "stars": 5,
+          "odds": "5/1",
+          "jockey": "C Lee",
+          "trainer": "Michael Keady",
+          "pos": 0,
+          "res": null,
+          "stake": 0.8,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "name": "All Weather Championships Handicap (Div 1)",
+      "class": "6",
+      "distance": "7f 36y",
+      "going": "Standard",
+      "runners": 11,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Tam Lin",
+          "stars": 5,
+          "odds": "5/2",
+          "jockey": "Jason Watson",
+          "trainer": "M Appleby",
+          "pos": 0,
+          "res": null,
+          "stake": 0.8,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Wolverhampton",
+      "name": "All Weather Championships Handicap (Div 2)",
+      "class": "6",
+      "distance": "7f 36y",
+      "going": "Standard",
+      "runners": 11,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Barry The Worm",
+          "stars": 5,
+          "odds": "11/4",
+          "jockey": "Finley Marsh",
+          "trainer": "E Smyth-Osbourne",
+          "pos": 0,
+          "res": null,
+          "stake": 0.8,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "distance": "6f 20y",
+      "going": "Standard",
+      "runners": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Zoulu Warrior",
+          "stars": 5,
+          "odds": "11/4",
+          "jockey": "Billy Loughnane",
+          "trainer": "H Main",
+          "pos": 0,
+          "res": null,
+          "stake": 0.8,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "meeting": "Wolverhampton",
+      "name": "AWC 14 Handicap",
+      "class": "6",
+      "distance": "1m 142y",
+      "going": "Standard",
+      "runners": 13,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "King Of Speed",
+          "stars": 5,
+          "odds": "9/2",
+          "jockey": "Billy Loughnane",
+          "trainer": "D M Loughnane",
+          "pos": 0,
+          "res": null,
+          "stake": 0.8,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite It's Actually Pretty Good Handicap",
+      "class": "6",
+      "distance": "1m 4f 51y",
+      "going": "Standard",
+      "runners": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Cavalry Call",
+          "stars": 5,
+          "odds": "7/4",
+          "jockey": "Billy Loughnane",
+          "trainer": "P Morris",
+          "pos": 0,
+          "res": null,
+          "stake": 0.8,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    }
+  ],
+  "score": {
+    "picks": 8,
+    "races": 8,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "nr": 0,
+    "pending": 8
+  },
+  "day": {
+    "bet": 0.8,
+    "units": 8,
+    "horses": 8,
+    "bet_horses": 0,
+    "total_stake": 6.4
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": -852.23,
+    "end": -852.23,
+    "next_stake": 0.8,
+    "ladder": [
+      2,
+      2,
+      4,
+      6
+    ],
+    "unit": 0.1,
+    "season_start": 10.0,
+    "season_end": -852.23
+  }
+}
