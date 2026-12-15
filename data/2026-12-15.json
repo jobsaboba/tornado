@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-15T19:30:27+0000",
+  "updated": "2026-12-15T20:00:33+0000",
   "races": [
     {
       "time": "17:00",
@@ -138,11 +138,11 @@
           "odds": "11/4",
           "jockey": "Billy Loughnane",
           "trainer": "H Main",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -853.51
         }
       ]
     },
@@ -198,26 +198,26 @@
   "score": {
     "picks": 8,
     "races": 8,
-    "settled": 5,
+    "settled": 6,
     "won": 2,
     "placed": 0,
-    "lost": 3,
+    "lost": 4,
     "nr": 0,
-    "pending": 3
+    "pending": 2
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 8,
-    "bet_horses": 5,
+    "bet_horses": 6,
     "total_stake": 6.4
   },
-  "staked": 4.0,
+  "staked": 4.8,
   "returned": 3.52,
-  "profit": -0.48,
+  "profit": -1.28,
   "bank": {
     "start": -852.23,
-    "end": -852.71,
+    "end": -853.51,
     "next_stake": 0.8,
     "ladder": [
       2,
@@ -227,6 +227,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -852.71
+    "season_end": -853.51
   }
 }
