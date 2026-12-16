@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T17:01:13+0000",
+  "updated": "2026-12-16T17:31:28+0000",
   "races": [
     {
       "time": "12:00",
@@ -450,11 +450,11 @@
           "odds": "4/1",
           "jockey": "Leigh Roche",
           "trainer": "M O'Callaghan",
-          "pos": 0,
-          "res": null,
+          "pos": 11,
+          "res": "LOSE",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": -1.0,
+          "bank": -852.13
         }
       ]
     },
@@ -474,11 +474,11 @@
           "odds": "12/1",
           "jockey": "Jason Hart",
           "trainer": "I Furtado",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": -1.0,
+          "bank": -853.13
         }
       ]
     },
@@ -750,26 +750,26 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 18,
+    "settled": 20,
     "won": 6,
     "placed": 5,
-    "lost": 7,
+    "lost": 9,
     "nr": 0,
-    "pending": 13
+    "pending": 11
   },
   "day": {
     "bet": 1.0,
     "units": 10,
     "horses": 31,
-    "bet_horses": 18,
+    "bet_horses": 20,
     "total_stake": 31.0
   },
-  "staked": 18.0,
+  "staked": 20.0,
   "returned": 20.68,
-  "profit": 2.68,
+  "profit": 0.68,
   "bank": {
     "start": -853.81,
-    "end": -851.13,
+    "end": -853.13,
     "next_stake": 1.0,
     "ladder": [
       2,
@@ -780,6 +780,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -851.13
+    "season_end": -853.13
   }
 }
