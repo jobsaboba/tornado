@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T19:31:29+0000",
+  "updated": "2026-12-16T20:01:54+0000",
   "races": [
     {
       "time": "12:00",
@@ -666,11 +666,11 @@
           "odds": "3/1",
           "jockey": "Ross Coakley",
           "trainer": "D P Coakley",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": -1.0,
+          "bank": -848.72
         }
       ]
     },
@@ -690,11 +690,11 @@
           "odds": "13/8",
           "jockey": "Daniel Muscutt",
           "trainer": "M Appleby",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": 0.97,
+          "bank": -847.75
         }
       ]
     },
@@ -750,26 +750,26 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 27,
-    "won": 8,
+    "settled": 29,
+    "won": 9,
     "placed": 8,
-    "lost": 11,
+    "lost": 12,
     "nr": 0,
-    "pending": 4
+    "pending": 2
   },
   "day": {
     "bet": 1.0,
     "units": 10,
     "horses": 31,
-    "bet_horses": 27,
+    "bet_horses": 29,
     "total_stake": 31.0
   },
-  "staked": 27.0,
-  "returned": 33.09,
-  "profit": 6.09,
+  "staked": 29.0,
+  "returned": 35.06,
+  "profit": 6.06,
   "bank": {
     "start": -853.81,
-    "end": -847.72,
+    "end": -847.75,
     "next_stake": 1.0,
     "ladder": [
       2,
@@ -780,6 +780,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -847.72
+    "season_end": -847.75
   }
 }
