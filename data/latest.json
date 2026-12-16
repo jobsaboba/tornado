@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T13:31:01+0000",
+  "updated": "2026-12-16T14:01:01+0000",
   "races": [
     {
       "time": "12:00",
@@ -114,11 +114,11 @@
           "odds": "10/1",
           "jockey": "A Mullen",
           "trainer": "B Haslam",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": -1.0,
+          "bank": -853.2
         }
       ]
     },
@@ -138,11 +138,11 @@
           "odds": "7/2",
           "jockey": "Brendan Powell",
           "trainer": "J Tizzard",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": -1.0,
+          "bank": -854.2
         }
       ]
     },
@@ -750,26 +750,26 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 4,
+    "settled": 6,
     "won": 1,
     "placed": 3,
-    "lost": 0,
+    "lost": 2,
     "nr": 0,
-    "pending": 27
+    "pending": 25
   },
   "day": {
     "bet": 1.0,
     "units": 10,
     "horses": 31,
-    "bet_horses": 4,
+    "bet_horses": 6,
     "total_stake": 31.0
   },
-  "staked": 4.0,
+  "staked": 6.0,
   "returned": 5.61,
-  "profit": 1.61,
+  "profit": -0.39,
   "bank": {
     "start": -853.81,
-    "end": -852.2,
+    "end": -854.2,
     "next_stake": 1.0,
     "ladder": [
       2,
@@ -780,6 +780,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -852.2
+    "season_end": -854.2
   }
 }
