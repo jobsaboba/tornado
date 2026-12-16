@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T14:31:03+0000",
+  "updated": "2026-12-16T15:01:04+0000",
   "races": [
     {
       "time": "12:00",
@@ -186,11 +186,11 @@
           "odds": "5/1",
           "jockey": "Laura Pearson",
           "trainer": "D Loughnane",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": -1.0,
+          "bank": -852.5
         }
       ]
     },
@@ -210,11 +210,11 @@
           "odds": "8/1",
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 1.0,
-          "profit": null,
-          "bank": null
+          "profit": -1.0,
+          "bank": -853.5
         }
       ]
     },
@@ -750,26 +750,26 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 7,
+    "settled": 9,
     "won": 2,
     "placed": 3,
-    "lost": 2,
+    "lost": 4,
     "nr": 0,
-    "pending": 24
+    "pending": 22
   },
   "day": {
     "bet": 1.0,
     "units": 10,
     "horses": 31,
-    "bet_horses": 7,
+    "bet_horses": 9,
     "total_stake": 31.0
   },
-  "staked": 7.0,
+  "staked": 9.0,
   "returned": 9.31,
-  "profit": 2.31,
+  "profit": 0.31,
   "bank": {
     "start": -853.81,
-    "end": -851.5,
+    "end": -853.5,
     "next_stake": 1.0,
     "ladder": [
       2,
@@ -780,6 +780,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -851.5
+    "season_end": -853.5
   }
 }
