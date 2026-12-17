@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T20:31:26+0000",
+  "updated": "2026-12-17T21:01:16+0000",
   "races": [
     {
       "time": "11:10",
@@ -738,11 +738,11 @@
           "odds": "13/8",
           "jockey": "Edward Greatrex",
           "trainer": "Ian Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -831.58
         }
       ]
     }
@@ -750,34 +750,32 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 27,
+    "settled": 28,
     "won": 12,
     "placed": 8,
-    "lost": 7,
+    "lost": 8,
     "nr": 3,
-    "pending": 1
+    "pending": 0
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 31,
-    "bet_horses": 27,
+    "bet_horses": 28,
     "total_stake": 22.4
   },
-  "staked": 21.6,
+  "staked": 22.4,
   "returned": 39.72,
-  "profit": 18.12,
+  "profit": 17.32,
   "bank": {
     "start": -848.9,
-    "end": -830.78,
-    "next_stake": 0.8,
+    "end": -831.58,
+    "next_stake": 0.4,
     "ladder": [
-      2,
-      4,
-      6
+      4
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -830.78
+    "season_end": -831.58
   }
 }
