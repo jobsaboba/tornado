@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T15:01:14+0000",
+  "updated": "2026-12-17T15:31:24+0000",
   "races": [
     {
       "time": "11:10",
@@ -522,11 +522,11 @@
           "odds": "5/1",
           "jockey": "Philip Byrnes",
           "trainer": "C Byrnes",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 0.0,
+          "bank": -828.75
         }
       ]
     },
@@ -546,11 +546,11 @@
           "odds": "3/1",
           "jockey": "Billy Loughnane",
           "trainer": "R Cook & J Bridger",
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -829.55
         }
       ]
     },
@@ -571,10 +571,10 @@
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -830.35
         }
       ]
     },
@@ -750,26 +750,26 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 19,
+    "settled": 22,
     "won": 11,
-    "placed": 3,
-    "lost": 5,
+    "placed": 4,
+    "lost": 7,
     "nr": 3,
-    "pending": 9
+    "pending": 6
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 31,
-    "bet_horses": 19,
+    "bet_horses": 22,
     "total_stake": 22.4
   },
-  "staked": 15.2,
-  "returned": 35.35,
-  "profit": 20.15,
+  "staked": 17.6,
+  "returned": 36.15,
+  "profit": 18.55,
   "bank": {
     "start": -848.9,
-    "end": -828.75,
+    "end": -830.35,
     "next_stake": 0.8,
     "ladder": [
       2,
@@ -778,6 +778,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -828.75
+    "season_end": -830.35
   }
 }
