@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T19:02:08+0000",
+  "updated": "2026-12-17T20:31:26+0000",
   "races": [
     {
       "time": "11:10",
@@ -714,11 +714,11 @@
           "odds": "5/2",
           "jockey": "D Egan",
           "trainer": "C Wallis",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.2,
+          "bank": -830.78
         }
       ]
     },
@@ -750,26 +750,26 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 26,
+    "settled": 27,
     "won": 12,
-    "placed": 7,
+    "placed": 8,
     "lost": 7,
     "nr": 3,
-    "pending": 2
+    "pending": 1
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 31,
-    "bet_horses": 26,
+    "bet_horses": 27,
     "total_stake": 22.4
   },
-  "staked": 20.8,
-  "returned": 39.12,
-  "profit": 18.32,
+  "staked": 21.6,
+  "returned": 39.72,
+  "profit": 18.12,
   "bank": {
     "start": -848.9,
-    "end": -830.58,
+    "end": -830.78,
     "next_stake": 0.8,
     "ladder": [
       2,
@@ -778,6 +778,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -830.58
+    "season_end": -830.78
   }
 }
