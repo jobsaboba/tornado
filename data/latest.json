@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T13:01:02+0000",
+  "updated": "2026-12-17T13:31:08+0000",
   "races": [
     {
       "time": "11:10",
@@ -210,11 +210,11 @@
           "odds": "5/4",
           "jockey": "Harry Cobden",
           "trainer": "P J Rothwell",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 0.6,
+          "bank": -838.83
         }
       ]
     },
@@ -234,11 +234,11 @@
           "odds": "2/1",
           "jockey": "Sean Houlihan",
           "trainer": "P Hobbs & J White",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 0.96,
+          "bank": -837.87
         }
       ]
     },
@@ -258,11 +258,11 @@
           "odds": "5/2",
           "jockey": "Ben Jones",
           "trainer": "B Pauling",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 1.2,
+          "bank": -836.67
         }
       ]
     },
@@ -750,26 +750,26 @@
   "score": {
     "picks": 31,
     "races": 31,
-    "settled": 6,
-    "won": 3,
+    "settled": 9,
+    "won": 6,
     "placed": 1,
     "lost": 2,
     "nr": 2,
-    "pending": 23
+    "pending": 20
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 31,
-    "bet_horses": 6,
+    "bet_horses": 9,
     "total_stake": 23.2
   },
-  "staked": 4.8,
-  "returned": 14.27,
-  "profit": 9.47,
+  "staked": 7.2,
+  "returned": 19.43,
+  "profit": 12.23,
   "bank": {
     "start": -848.9,
-    "end": -839.43,
+    "end": -836.67,
     "next_stake": 0.8,
     "ladder": [
       2,
@@ -778,6 +778,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -839.43
+    "season_end": -836.67
   }
 }
