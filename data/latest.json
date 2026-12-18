@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18T14:31:09+0000",
+  "updated": "2026-12-18T15:01:03+0000",
   "races": [
     {
       "time": "11:35",
@@ -210,11 +210,11 @@
           "odds": "9/2",
           "jockey": "George Wood",
           "trainer": "James Owen",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.02,
+          "bank": -831.89
         }
       ]
     },
@@ -234,11 +234,11 @@
           "odds": "7/4",
           "jockey": "Harry Skelton",
           "trainer": "T Ellis",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 0.42,
+          "bank": -831.47
         }
       ]
     },
@@ -726,32 +726,32 @@
   "score": {
     "picks": 30,
     "races": 30,
-    "settled": 7,
-    "won": 2,
-    "placed": 3,
+    "settled": 9,
+    "won": 3,
+    "placed": 4,
     "lost": 2,
     "nr": 1,
-    "pending": 22
+    "pending": 20
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 30,
-    "bet_horses": 7,
+    "bet_horses": 9,
     "total_stake": 11.6
   },
-  "staked": 2.8,
-  "returned": 2.51,
-  "profit": -0.29,
+  "staked": 3.6,
+  "returned": 3.71,
+  "profit": 0.11,
   "bank": {
     "start": -831.58,
-    "end": -831.87,
+    "end": -831.47,
     "next_stake": 0.4,
     "ladder": [
       4
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -831.87
+    "season_end": -831.47
   }
 }
