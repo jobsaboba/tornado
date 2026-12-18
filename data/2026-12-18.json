@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18T13:30:59+0000",
+  "updated": "2026-12-18T14:01:04+0000",
   "races": [
     {
       "time": "11:35",
@@ -114,11 +114,11 @@
           "odds": "5/1",
           "jockey": "Harry Cobden",
           "trainer": "J & A O'Neill",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 0.0,
+          "bank": -831.07
         }
       ]
     },
@@ -726,22 +726,22 @@
   "score": {
     "picks": 30,
     "races": 30,
-    "settled": 4,
+    "settled": 5,
     "won": 2,
-    "placed": 2,
+    "placed": 3,
     "lost": 0,
     "nr": 1,
-    "pending": 25
+    "pending": 24
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 30,
-    "bet_horses": 4,
+    "bet_horses": 5,
     "total_stake": 11.6
   },
-  "staked": 1.6,
-  "returned": 2.11,
+  "staked": 2.0,
+  "returned": 2.51,
   "profit": 0.51,
   "bank": {
     "start": -831.58,
