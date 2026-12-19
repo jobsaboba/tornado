@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T14:01:04+0000",
+  "updated": "2026-12-19T14:31:08+0000",
   "races": [
     {
       "time": "11:32",
@@ -330,11 +330,11 @@
           "odds": "5/1",
           "jockey": "Stan Sheppard",
           "trainer": "Miss E C Lavelle",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 2.4,
+          "bank": -838.34
         }
       ]
     },
@@ -354,11 +354,11 @@
           "odds": "11/4",
           "jockey": "Billy Loughnane",
           "trainer": "C Appleby",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.18,
+          "bank": -838.52
         }
       ]
     },
@@ -894,26 +894,26 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 13,
-    "won": 0,
-    "placed": 3,
+    "settled": 15,
+    "won": 1,
+    "placed": 4,
     "lost": 10,
     "nr": 1,
-    "pending": 23
+    "pending": 21
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 37,
-    "bet_horses": 13,
+    "bet_horses": 15,
     "total_stake": 28.8
   },
-  "staked": 10.4,
-  "returned": 2.4,
-  "profit": -8.0,
+  "staked": 12.0,
+  "returned": 6.22,
+  "profit": -5.78,
   "bank": {
     "start": -832.74,
-    "end": -840.74,
+    "end": -838.52,
     "next_stake": 0.8,
     "ladder": [
       4,
@@ -921,6 +921,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -840.74
+    "season_end": -838.52
   }
 }
