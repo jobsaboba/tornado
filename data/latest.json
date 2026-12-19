@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "updated": "2026-12-19T05:30:01+0000",
+  "updated": "2026-12-19T13:01:04+0000",
   "races": [
     {
       "time": "11:32",
@@ -18,11 +18,11 @@
           "odds": "9/2",
           "jockey": "Carl Millar",
           "trainer": "C Collins",
-          "pos": 0,
-          "res": null,
+          "pos": 10,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -833.54
         }
       ]
     },
@@ -43,10 +43,10 @@
           "jockey": "Alice Stevens",
           "trainer": "Micky Hammond",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -834.34
         }
       ]
     },
@@ -66,11 +66,11 @@
           "odds": "9/4",
           "jockey": "Beau Morgan",
           "trainer": "B Pauling",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -835.14
         }
       ]
     },
@@ -90,11 +90,11 @@
           "odds": "8/1",
           "jockey": "Daniel King",
           "trainer": "Cian Hughes",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -835.94
         }
       ]
     },
@@ -115,10 +115,10 @@
           "jockey": "David Bass",
           "trainer": "M Comley",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -836.74
         }
       ]
     },
@@ -138,11 +138,11 @@
           "odds": "10/3",
           "jockey": "Freddie Gingell",
           "trainer": "J Tizzard",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -837.54
         }
       ]
     },
@@ -894,26 +894,26 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 0,
+    "settled": 6,
     "won": 0,
     "placed": 0,
-    "lost": 0,
+    "lost": 6,
     "nr": 0,
-    "pending": 37
+    "pending": 31
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 37,
-    "bet_horses": 0,
+    "bet_horses": 6,
     "total_stake": 29.6
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 4.8,
+  "returned": 0.0,
+  "profit": -4.8,
   "bank": {
     "start": -832.74,
-    "end": -832.74,
+    "end": -837.54,
     "next_stake": 0.8,
     "ladder": [
       4,
@@ -921,6 +921,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -832.74
+    "season_end": -837.54
   }
 }
