@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updated": "2026-12-20T05:30:01+0000",
+  "updated": "2026-12-20T13:00:26+0000",
   "races": [
     {
       "time": "11:33",
@@ -18,11 +18,11 @@
           "odds": "9/4",
           "jockey": "Billy Loughnane",
           "trainer": "A W Carroll",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.4,
+          "bank": -831.59
         }
       ]
     },
@@ -42,11 +42,11 @@
           "odds": "11/8",
           "jockey": "L Morris",
           "trainer": "Hayley Burton",
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -831.89
         }
       ]
     },
@@ -66,11 +66,11 @@
           "odds": "7/2",
           "jockey": "George Wood",
           "trainer": "R Spencer",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.04,
+          "bank": -831.93
         }
       ]
     },
@@ -91,8 +91,8 @@
           "jockey": "Tom Cannon",
           "trainer": "L Wadham",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -198,26 +198,26 @@
   "score": {
     "picks": 8,
     "races": 8,
-    "settled": 0,
-    "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "nr": 0,
-    "pending": 8
+    "settled": 3,
+    "won": 1,
+    "placed": 1,
+    "lost": 1,
+    "nr": 1,
+    "pending": 4
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 8,
-    "bet_horses": 0,
-    "total_stake": 2.4
+    "bet_horses": 3,
+    "total_stake": 2.1
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 0.9,
+  "returned": 0.96,
+  "profit": 0.06,
   "bank": {
     "start": -831.99,
-    "end": -831.99,
+    "end": -831.93,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -226,6 +226,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -831.99
+    "season_end": -831.93
   }
 }
