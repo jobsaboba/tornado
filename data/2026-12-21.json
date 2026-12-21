@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-21T13:00:52+0000",
+  "updated": "2026-12-21T13:30:50+0000",
   "races": [
     {
       "time": "12:10",
@@ -138,11 +138,11 @@
           "odds": "12/1",
           "jockey": "David Noonan",
           "trainer": "D Pipe",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -832.12
         }
       ]
     },
@@ -235,8 +235,8 @@
           "jockey": "David Noonan",
           "trainer": "Tim Vaughan",
           "pos": 0,
-          "res": null,
-          "stake": 0.4,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -462,26 +462,26 @@
   "score": {
     "picks": 19,
     "races": 19,
-    "settled": 5,
+    "settled": 6,
     "won": 2,
     "placed": 2,
-    "lost": 1,
-    "nr": 1,
-    "pending": 13
+    "lost": 2,
+    "nr": 2,
+    "pending": 11
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 19,
-    "bet_horses": 5,
-    "total_stake": 7.2
+    "bet_horses": 6,
+    "total_stake": 6.8
   },
-  "staked": 2.0,
+  "staked": 2.4,
   "returned": 2.42,
-  "profit": 0.42,
+  "profit": 0.02,
   "bank": {
     "start": -832.14,
-    "end": -831.72,
+    "end": -832.12,
     "next_stake": 0.4,
     "ladder": [
       1,
@@ -491,6 +491,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -831.72
+    "season_end": -832.12
   }
 }
