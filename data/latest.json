@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T20:00:38+0000",
+  "updated": "2026-12-22T20:30:57+0000",
   "races": [
     {
       "time": "13:30",
@@ -306,11 +306,11 @@
           "odds": "11/4",
           "jockey": "Billy Loughnane",
           "trainer": "P D Evans",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -832.8
         }
       ]
     },
@@ -342,26 +342,26 @@
   "score": {
     "picks": 14,
     "races": 14,
-    "settled": 11,
+    "settled": 12,
     "won": 3,
     "placed": 4,
-    "lost": 4,
+    "lost": 5,
     "nr": 1,
-    "pending": 2
+    "pending": 1
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 14,
-    "bet_horses": 11,
+    "bet_horses": 12,
     "total_stake": 5.2
   },
-  "staked": 4.4,
+  "staked": 4.8,
   "returned": 4.01,
-  "profit": -0.39,
+  "profit": -0.79,
   "bank": {
     "start": -832.01,
-    "end": -832.4,
+    "end": -832.8,
     "next_stake": 0.4,
     "ladder": [
       2,
@@ -369,6 +369,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -832.4
+    "season_end": -832.8
   }
 }
