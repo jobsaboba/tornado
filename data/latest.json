@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T19:30:42+0000",
+  "updated": "2026-12-22T20:00:38+0000",
   "races": [
     {
       "time": "13:30",
@@ -282,11 +282,11 @@
           "odds": "9/4",
           "jockey": "Isobelle Chalmers",
           "trainer": "J Insole",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 0.54,
+          "bank": -832.4
         }
       ]
     },
@@ -342,26 +342,26 @@
   "score": {
     "picks": 14,
     "races": 14,
-    "settled": 10,
-    "won": 2,
+    "settled": 11,
+    "won": 3,
     "placed": 4,
     "lost": 4,
     "nr": 1,
-    "pending": 3
+    "pending": 2
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 14,
-    "bet_horses": 10,
+    "bet_horses": 11,
     "total_stake": 5.2
   },
-  "staked": 4.0,
-  "returned": 3.07,
-  "profit": -0.93,
+  "staked": 4.4,
+  "returned": 4.01,
+  "profit": -0.39,
   "bank": {
     "start": -832.01,
-    "end": -832.94,
+    "end": -832.4,
     "next_stake": 0.4,
     "ladder": [
       2,
@@ -369,6 +369,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -832.94
+    "season_end": -832.4
   }
 }
