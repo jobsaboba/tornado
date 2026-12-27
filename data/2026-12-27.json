@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T13:31:07+0000",
+  "updated": "2026-12-27T14:01:17+0000",
   "races": [
     {
       "time": "11:45",
@@ -210,11 +210,11 @@
           "odds": "8/11",
           "jockey": "Paul Townend",
           "trainer": "W P Mullins",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 0.35,
+          "bank": -832.73
         }
       ]
     },
@@ -234,11 +234,11 @@
           "odds": "9/2",
           "jockey": "Ned Fox",
           "trainer": "Miss V Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -833.53
         }
       ]
     },
@@ -282,11 +282,11 @@
           "odds": "2/1",
           "jockey": "H Crouch",
           "trainer": "Ollie Sangster",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.24,
+          "bank": -833.77
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 8,
-    "won": 3,
-    "placed": 2,
-    "lost": 3,
+    "settled": 11,
+    "won": 4,
+    "placed": 3,
+    "lost": 4,
     "nr": 2,
-    "pending": 22
+    "pending": 19
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 32,
-    "bet_horses": 8,
+    "bet_horses": 11,
     "total_stake": 24.0
   },
-  "staked": 6.4,
-  "returned": 10.08,
-  "profit": 3.68,
+  "staked": 8.8,
+  "returned": 11.79,
+  "profit": 2.99,
   "bank": {
     "start": -836.76,
-    "end": -833.08,
+    "end": -833.77,
     "next_stake": 0.8,
     "ladder": [
       2,
@@ -803,6 +803,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -833.08
+    "season_end": -833.77
   }
 }
