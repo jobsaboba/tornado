@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T14:01:17+0000",
+  "updated": "2026-12-27T14:31:14+0000",
   "races": [
     {
       "time": "11:45",
@@ -306,11 +306,11 @@
           "odds": "14/1",
           "jockey": "Miss J Walton",
           "trainer": "P J Rothwell",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 0.72,
+          "bank": -833.05
         }
       ]
     },
@@ -331,10 +331,10 @@
           "jockey": "Sam Twiston-Davies",
           "trainer": "P F Nicholls",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -833.85
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 11,
+    "settled": 13,
     "won": 4,
-    "placed": 3,
-    "lost": 4,
+    "placed": 4,
+    "lost": 5,
     "nr": 2,
-    "pending": 19
+    "pending": 17
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 32,
-    "bet_horses": 11,
+    "bet_horses": 13,
     "total_stake": 24.0
   },
-  "staked": 8.8,
-  "returned": 11.79,
-  "profit": 2.99,
+  "staked": 10.4,
+  "returned": 13.31,
+  "profit": 2.91,
   "bank": {
     "start": -836.76,
-    "end": -833.77,
+    "end": -833.85,
     "next_stake": 0.8,
     "ladder": [
       2,
@@ -803,6 +803,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -833.77
+    "season_end": -833.85
   }
 }
