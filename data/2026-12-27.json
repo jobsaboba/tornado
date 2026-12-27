@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T13:01:16+0000",
+  "updated": "2026-12-27T13:31:07+0000",
   "races": [
     {
       "time": "11:45",
@@ -138,11 +138,11 @@
           "odds": "6/1",
           "jockey": "Taylor Fisher",
           "trainer": "J Tickle",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": -0.8,
+          "bank": -835.88
         }
       ]
     },
@@ -162,11 +162,11 @@
           "odds": "10/1",
           "jockey": "Cian Quirke",
           "trainer": "M J McDonagh",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 0.4,
+          "bank": -835.48
         }
       ]
     },
@@ -186,11 +186,11 @@
           "odds": "5/1",
           "jockey": "B S Hughes",
           "trainer": "C E Longsdon",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.8,
-          "profit": null,
-          "bank": null
+          "profit": 2.4,
+          "bank": -833.08
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 5,
-    "won": 2,
-    "placed": 1,
-    "lost": 2,
+    "settled": 8,
+    "won": 3,
+    "placed": 2,
+    "lost": 3,
     "nr": 2,
-    "pending": 25
+    "pending": 22
   },
   "day": {
     "bet": 0.8,
     "units": 8,
     "horses": 32,
-    "bet_horses": 5,
+    "bet_horses": 8,
     "total_stake": 24.0
   },
-  "staked": 4.0,
-  "returned": 5.68,
-  "profit": 1.68,
+  "staked": 6.4,
+  "returned": 10.08,
+  "profit": 3.68,
   "bank": {
     "start": -836.76,
-    "end": -835.08,
+    "end": -833.08,
     "next_stake": 0.8,
     "ladder": [
       2,
@@ -803,6 +803,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -835.08
+    "season_end": -833.08
   }
 }
