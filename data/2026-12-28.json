@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T15:31:14+0000",
+  "updated": "2026-12-28T16:31:20+0000",
   "races": [
     {
       "time": "11:40",
@@ -690,11 +690,11 @@
           "odds": "11/2",
           "jockey": "K Shoemark",
           "trainer": "E Walker",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": 1.98,
+          "bank": -816.54
         }
       ]
     },
@@ -774,26 +774,26 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 27,
-    "won": 11,
+    "settled": 28,
+    "won": 12,
     "placed": 5,
     "lost": 11,
     "nr": 2,
-    "pending": 3
+    "pending": 2
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 32,
-    "bet_horses": 27,
+    "bet_horses": 28,
     "total_stake": 18.0
   },
-  "staked": 16.2,
-  "returned": 25.72,
-  "profit": 9.52,
+  "staked": 16.8,
+  "returned": 28.3,
+  "profit": 11.5,
   "bank": {
     "start": -828.04,
-    "end": -818.52,
+    "end": -816.54,
     "next_stake": 0.6,
     "ladder": [
       2,
@@ -801,6 +801,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -818.52
+    "season_end": -816.54
   }
 }
