@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T17:01:01+0000",
+  "updated": "2026-12-28T18:01:02+0000",
   "races": [
     {
       "time": "11:40",
@@ -738,11 +738,11 @@
           "odds": "7/1",
           "jockey": "D Fentiman",
           "trainer": "T D Easterby",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.6,
-          "profit": null,
-          "bank": null
+          "profit": 0.12,
+          "bank": -817.02
         }
       ]
     },
@@ -774,33 +774,34 @@
   "score": {
     "picks": 32,
     "races": 32,
-    "settled": 29,
+    "settled": 30,
     "won": 12,
-    "placed": 5,
+    "placed": 6,
     "lost": 12,
     "nr": 2,
-    "pending": 1
+    "pending": 0
   },
   "day": {
     "bet": 0.6,
     "units": 6,
     "horses": 32,
-    "bet_horses": 29,
+    "bet_horses": 30,
     "total_stake": 18.0
   },
-  "staked": 17.4,
-  "returned": 28.3,
-  "profit": 10.9,
+  "staked": 18.0,
+  "returned": 29.02,
+  "profit": 11.02,
   "bank": {
     "start": -828.04,
-    "end": -817.14,
-    "next_stake": 0.6,
+    "end": -817.02,
+    "next_stake": 0.3,
     "ladder": [
+      1,
       2,
-      4
+      2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -817.14
+    "season_end": -817.02
   }
 }
