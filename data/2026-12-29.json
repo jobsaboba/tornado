@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T05:30:01+0000",
+  "updated": "2026-12-29T13:01:01+0000",
   "races": [
     {
       "time": "11:40",
@@ -19,10 +19,10 @@
           "jockey": "Mr A Burke-Ott",
           "trainer": "Miss M Harding",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -817.32
         }
       ]
     },
@@ -42,11 +42,11 @@
           "odds": "7/2",
           "jockey": "William Shanahan",
           "trainer": "I Furtado",
-          "pos": 0,
-          "res": null,
+          "pos": 8,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -817.62
         }
       ]
     },
@@ -66,11 +66,11 @@
           "odds": "4/1",
           "jockey": "Daniel King",
           "trainer": "T Cooper",
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -817.92
         }
       ]
     },
@@ -91,10 +91,10 @@
           "jockey": "Ross Sugrue",
           "trainer": "P J Rothwell",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -818.22
         }
       ]
     },
@@ -115,10 +115,10 @@
           "jockey": "Jack Kennedy",
           "trainer": "G Elliott",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -818.52
         }
       ]
     },
@@ -138,11 +138,11 @@
           "odds": "11/4",
           "jockey": "D R Fox",
           "trainer": "L Russell & M Scudamore",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.07,
+          "bank": -818.59
         }
       ]
     },
@@ -162,11 +162,11 @@
           "odds": "9/4",
           "jockey": "Brendan Powell",
           "trainer": "Miss E C Lavelle",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -818.89
         }
       ]
     },
@@ -186,11 +186,11 @@
           "odds": "4/1",
           "jockey": "Sean O'Keeffe",
           "trainer": "M J McDonagh",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.03,
+          "bank": -818.92
         }
       ]
     },
@@ -427,8 +427,8 @@
           "jockey": "James Bowen",
           "trainer": "N J Henderson",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -630,26 +630,26 @@
   "score": {
     "picks": 26,
     "races": 26,
-    "settled": 0,
+    "settled": 8,
     "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "nr": 0,
-    "pending": 26
+    "placed": 2,
+    "lost": 6,
+    "nr": 1,
+    "pending": 17
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 26,
-    "bet_horses": 0,
-    "total_stake": 7.8
+    "bet_horses": 8,
+    "total_stake": 7.5
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 2.4,
+  "returned": 0.5,
+  "profit": -1.9,
   "bank": {
     "start": -817.02,
-    "end": -817.02,
+    "end": -818.92,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -658,6 +658,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -817.02
+    "season_end": -818.92
   }
 }
