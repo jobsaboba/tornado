@@ -1,0 +1,663 @@
+{
+  "date": "2026-12-29",
+  "updated": "2026-12-29T05:30:01+0000",
+  "races": [
+    {
+      "time": "11:40",
+      "meeting": "Limerick",
+      "name": "Ballyduane Stud Maiden Hunters Chase",
+      "class": "",
+      "distance": "2m 6f 120y",
+      "going": "Soft to heavy",
+      "runners": 13,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Hunt Away",
+          "stars": 5,
+          "odds": "5/2",
+          "jockey": "Mr A Burke-Ott",
+          "trainer": "Miss M Harding",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "11:45",
+      "meeting": "Doncaster",
+      "name": "BetTOM Best Odds Guaranteed Conditional Jockeys' Handicap Hurdle",
+      "class": "4",
+      "distance": "2m 128y",
+      "going": "Good-good to soft in places",
+      "runners": 9,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Northwest Passage",
+          "stars": 5,
+          "odds": "7/2",
+          "jockey": "William Shanahan",
+          "trainer": "I Furtado",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "12:00",
+      "meeting": "Leopardstown",
+      "name": "Irish Stallion Farms EBF Academy Hurdle",
+      "class": "",
+      "distance": "2m 2f",
+      "going": "Hurdle: yielding; chase: good to yielding",
+      "runners": 20,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Irish Fusilier",
+          "stars": 5,
+          "odds": "4/1",
+          "jockey": "Daniel King",
+          "trainer": "T Cooper",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "12:15",
+      "meeting": "Limerick",
+      "name": "Mr.Binman Novice Handicap Chase",
+      "class": "",
+      "distance": "2m 6f 120y",
+      "going": "Soft to heavy",
+      "runners": 19,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Kingkong Ciergues",
+          "stars": 5,
+          "odds": "8/1",
+          "jockey": "Ross Sugrue",
+          "trainer": "P J Rothwell",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "12:30",
+      "meeting": "Leopardstown",
+      "name": "Donohue Marquees Maiden Hurdle",
+      "class": "",
+      "distance": "2m 4f 103y",
+      "going": "Hurdle: yielding; chase: good to yielding",
+      "runners": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Charismatic Kid",
+          "stars": 5,
+          "odds": "15/8",
+          "jockey": "Jack Kennedy",
+          "trainer": "G Elliott",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "12:37",
+      "meeting": "Kelso",
+      "name": "Border Chainsaw & Stihl Maiden Hurdle (GBB Race) (Div 1)",
+      "class": "4",
+      "distance": "2m 51y",
+      "going": "Good to soft",
+      "runners": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Vino Victrix",
+          "stars": 5,
+          "odds": "11/4",
+          "jockey": "D R Fox",
+          "trainer": "L Russell & M Scudamore",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "12:43",
+      "meeting": "Newbury",
+      "name": "Play Coral's Free 'Racing-Super-Series' Mares' Handicap Hurdle",
+      "class": "3",
+      "distance": "2m 69y",
+      "going": "Hurdle: good to soft-soft in places; chase: good",
+      "runners": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Fern Gully",
+          "stars": 5,
+          "odds": "9/4",
+          "jockey": "Brendan Powell",
+          "trainer": "Miss E C Lavelle",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "12:50",
+      "meeting": "Limerick",
+      "name": "McMahons Builders Providers Handicap Hurdle (0-100) (Div 1)",
+      "class": "",
+      "distance": "2m 3f",
+      "going": "Soft to heavy",
+      "runners": 19,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Springboard",
+          "stars": 5,
+          "odds": "4/1",
+          "jockey": "Sean O'Keeffe",
+          "trainer": "M J McDonagh",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:05",
+      "meeting": "Leopardstown",
+      "name": "SIS Supporting Irish Racing Irish EBF Novice Handicap Hurdle",
+      "class": "",
+      "distance": "2m 4f 103y",
+      "going": "Hurdle: yielding; chase: good to yielding",
+      "runners": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Young Rebel",
+          "stars": 5,
+          "odds": "6/1",
+          "jockey": "Harry Cobden",
+          "trainer": "E Mullins",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:10",
+      "meeting": "Kelso",
+      "name": "Border Chainsaw & Stihl Maiden Hurdle (GBB Race) (Div 2)",
+      "class": "4",
+      "distance": "2m 51y",
+      "going": "Good to soft",
+      "runners": 11,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Measure Of A Man",
+          "stars": 5,
+          "odds": "4/1",
+          "jockey": "B S Hughes",
+          "trainer": "Ruth Jefferson",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:15",
+      "meeting": "Newbury",
+      "name": "Coral Racing Club 'Join For Free' Handicap Chase (GBB Race)",
+      "class": "3",
+      "distance": "2m 92y",
+      "going": "Hurdle: good to soft-soft in places; chase: good",
+      "runners": 12,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Looping D'arc",
+          "stars": 5,
+          "odds": "3/1",
+          "jockey": "James Bowen",
+          "trainer": "W Greatrex",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:25",
+      "meeting": "Limerick",
+      "name": "McMahons Builders Providers Handicap Hurdle (0-100) (Div 2)",
+      "class": "",
+      "distance": "2m 3f",
+      "going": "Soft to heavy",
+      "runners": 19,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Stily",
+          "stars": 5,
+          "odds": "7/2",
+          "jockey": "Sean O'Keeffe",
+          "trainer": "M J McDonagh",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:30",
+      "meeting": "Doncaster",
+      "name": "BetTOM Betting Site UK EBF 'National Hunt' Novices' Hurdle (GBB Race)",
+      "class": "4",
+      "distance": "2m 3f 88y",
+      "going": "Good-good to soft in places",
+      "runners": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Tread Carefully",
+          "stars": 5,
+          "odds": "6/1",
+          "jockey": "Jamie Brace",
+          "trainer": "N & W Twiston-Davies",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:37",
+      "meeting": "Leopardstown",
+      "name": "Adare Manor Opportunity Handicap Chase",
+      "class": "",
+      "distance": "3m 100y",
+      "going": "Hurdle: yielding; chase: good to yielding",
+      "runners": 24,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Fountain House",
+          "stars": 5,
+          "odds": "10/1",
+          "jockey": "Peter Smithers",
+          "trainer": "Ian McCarthy",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "13:45",
+      "meeting": "Kelso",
+      "name": "Every Race Live On Racing TV Mares' Handicap Hurdle",
+      "class": "4",
+      "distance": "2m 2f 25y",
+      "going": "Good to soft",
+      "runners": 8,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Guts And Glory",
+          "stars": 5,
+          "odds": "12/1",
+          "jockey": "Ryan Mania",
+          "trainer": "K Scott",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "14:00",
+      "meeting": "Limerick",
+      "name": "QuinnBet Handicap Hurdle (Listed)",
+      "class": "1",
+      "distance": "2m",
+      "going": "Soft to heavy",
+      "runners": 8,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Johnny Rambo",
+          "stars": 5,
+          "odds": "4/1",
+          "jockey": "Rian Lane",
+          "trainer": "D Duggan",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "14:10",
+      "meeting": "Leopardstown",
+      "name": "Donohue Marquees Irish EBF Kerrymount Mares Hurdle (Grade 3)",
+      "class": "1",
+      "distance": "2m 4f 103y",
+      "going": "Hurdle: yielding; chase: good to yielding",
+      "runners": 9,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Air Of Entitlement",
+          "stars": 5,
+          "odds": "2/1",
+          "jockey": "Darragh O'Keeffe",
+          "trainer": "H De Bromhead",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "14:22",
+      "meeting": "Newbury",
+      "name": "Coral Mandarin Handicap Chase (GBB Race)",
+      "class": "2",
+      "distance": "3m 1f 214y",
+      "going": "Hurdle: good to soft-soft in places; chase: good",
+      "runners": 9,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Calimystic",
+          "stars": 5,
+          "odds": "10/1",
+          "jockey": "James Bowen",
+          "trainer": "N J Henderson",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "14:57",
+      "meeting": "Newbury",
+      "name": "Coral Challow Novices' Hurdle (Grade 1) (In Memory of Tom O'Brien) (GBB Race)",
+      "class": "1",
+      "distance": "2m 4f 118y",
+      "going": "Hurdle: good to soft-soft in places; chase: good",
+      "runners": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Diamond Street",
+          "stars": 5,
+          "odds": "9/4",
+          "jockey": "Harry Skelton",
+          "trainer": "D Skelton",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "15:03",
+      "meeting": "Limerick",
+      "name": "Connolly's RED MILLS Irish EBF Auction & Median Maiden Hurdle",
+      "class": "",
+      "distance": "2m 3f",
+      "going": "Soft to heavy",
+      "runners": 14,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Dinner Dance",
+          "stars": 5,
+          "odds": "5/2",
+          "jockey": "Sam Ewing",
+          "trainer": "G Elliott",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "15:14",
+      "meeting": "Leopardstown",
+      "name": "Paddy Power Apparently It's Tuesday Handicap Hurdle (0-150) (Listed)",
+      "class": "1",
+      "distance": "2m 4f 103y",
+      "going": "Hurdle: yielding; chase: good to yielding",
+      "runners": 17,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Ol Man Dingle",
+          "stars": 5,
+          "odds": "12/1",
+          "jockey": "Michael Kenneally",
+          "trainer": "E Griffin",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "15:30",
+      "meeting": "Newbury",
+      "name": "Join Coral 'Bet 10 Pound Get 50 Pound' Handicap Hurdle",
+      "class": "3",
+      "distance": "2m 4f 118y",
+      "going": "Hurdle: good to soft-soft in places; chase: good",
+      "runners": 15,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Sappingirl",
+          "stars": 5,
+          "odds": "4/1",
+          "jockey": "Sam Twiston-Davies",
+          "trainer": "P F Nicholls",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "15:33",
+      "meeting": "Limerick",
+      "name": "Limerick Racecourse Vets Maiden Hurdle (In Memory Of Andrew McNamara)",
+      "class": "",
+      "distance": "2m 3f",
+      "going": "Soft to heavy",
+      "runners": 17,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Nothingtodowithyou",
+          "stars": 5,
+          "odds": "9/2",
+          "jockey": "Luke Burke Ott",
+          "trainer": "A Ott",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Wolverhampton",
+      "name": "All Weather Championships Season 14 Nursery",
+      "class": "5",
+      "distance": "6f 20y",
+      "going": "Standard",
+      "runners": 10,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Raslan",
+          "stars": 5,
+          "odds": "9/4",
+          "jockey": "Billy Loughnane",
+          "trainer": "G Boughey",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Wolverhampton",
+      "name": "AWC Finals Day At Newcastle 26th March Nursery",
+      "class": "6",
+      "distance": "1m 142y",
+      "going": "Standard",
+      "runners": 11,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Orfilia",
+          "stars": 5,
+          "odds": "6/1",
+          "jockey": "Cieren Fallon",
+          "trainer": "D O'Meara",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "class": "5",
+      "distance": "1m 1f 104y",
+      "going": "Standard",
+      "runners": 8,
+      "picks": [
+        {
+          "rank": 1,
+          "horse": "Mr Nugget",
+          "stars": 5,
+          "odds": "9/2",
+          "jockey": "Rowan Scott",
+          "trainer": "D M Simcock",
+          "pos": 0,
+          "res": null,
+          "stake": 0.3,
+          "profit": null,
+          "bank": null
+        }
+      ]
+    }
+  ],
+  "score": {
+    "picks": 26,
+    "races": 26,
+    "settled": 0,
+    "won": 0,
+    "placed": 0,
+    "lost": 0,
+    "nr": 0,
+    "pending": 26
+  },
+  "day": {
+    "bet": 0.3,
+    "units": 3,
+    "horses": 26,
+    "bet_horses": 0,
+    "total_stake": 7.8
+  },
+  "staked": 0,
+  "returned": 0,
+  "profit": 0,
+  "bank": {
+    "start": -817.02,
+    "end": -817.02,
+    "next_stake": 0.3,
+    "ladder": [
+      1,
+      2,
+      2
+    ],
+    "unit": 0.1,
+    "season_start": 10.0,
+    "season_end": -817.02
+  }
+}
