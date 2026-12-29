@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T18:31:18+0000",
+  "updated": "2026-12-29T19:31:49+0000",
   "races": [
     {
       "time": "11:40",
@@ -594,11 +594,11 @@
           "odds": "6/1",
           "jockey": "Cieren Fallon",
           "trainer": "D O'Meara",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.03,
+          "bank": -821.47
         }
       ]
     },
@@ -630,26 +630,26 @@
   "score": {
     "picks": 26,
     "races": 26,
-    "settled": 23,
+    "settled": 24,
     "won": 1,
-    "placed": 6,
+    "placed": 7,
     "lost": 16,
     "nr": 1,
-    "pending": 2
+    "pending": 1
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 26,
-    "bet_horses": 23,
+    "bet_horses": 24,
     "total_stake": 7.5
   },
-  "staked": 6.9,
-  "returned": 2.42,
-  "profit": -4.48,
+  "staked": 7.2,
+  "returned": 2.75,
+  "profit": -4.45,
   "bank": {
     "start": -817.02,
-    "end": -821.5,
+    "end": -821.47,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -658,6 +658,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -821.5
+    "season_end": -821.47
   }
 }
