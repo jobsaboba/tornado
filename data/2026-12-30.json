@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updated": "2026-12-30T19:00:46+0000",
+  "updated": "2026-12-30T19:31:03+0000",
   "races": [
     {
       "time": "12:15",
@@ -354,11 +354,11 @@
           "odds": "5/1",
           "jockey": "Billy Loughnane",
           "trainer": "M Dods",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 0.0,
+          "bank": -821.69
         }
       ]
     }
@@ -366,32 +366,30 @@
   "score": {
     "picks": 15,
     "races": 15,
-    "settled": 14,
+    "settled": 15,
     "won": 3,
-    "placed": 4,
+    "placed": 5,
     "lost": 7,
     "nr": 0,
-    "pending": 1
+    "pending": 0
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 15,
-    "bet_horses": 14,
+    "bet_horses": 15,
     "total_stake": 6.0
   },
-  "staked": 5.6,
-  "returned": 5.68,
+  "staked": 6.0,
+  "returned": 6.08,
   "profit": 0.08,
   "bank": {
     "start": -821.77,
     "end": -821.69,
     "next_stake": 0.4,
     "ladder": [
-      1,
       2,
-      2,
-      3
+      2
     ],
     "unit": 0.1,
     "season_start": 10.0,
