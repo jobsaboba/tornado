@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-31T13:00:49+0000",
+  "updated": "2026-12-31T13:30:54+0000",
   "races": [
     {
       "time": "11:10",
@@ -186,11 +186,11 @@
           "odds": "4/1",
           "jockey": "Ricky Doyle",
           "trainer": "A L T Moore",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.04,
+          "bank": -820.62
         }
       ]
     },
@@ -210,11 +210,11 @@
           "odds": "6/4",
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -821.02
         }
       ]
     },
@@ -235,10 +235,10 @@
           "jockey": "R T Dunne",
           "trainer": "S Drinkwater",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": -0.4,
+          "bank": -821.42
         }
       ]
     },
@@ -258,11 +258,11 @@
           "odds": "2/1",
           "jockey": "L Morris",
           "trainer": "A Watson",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.4,
-          "profit": null,
-          "bank": null
+          "profit": 0.48,
+          "bank": -820.94
         }
       ]
     },
@@ -606,26 +606,26 @@
   "score": {
     "picks": 25,
     "races": 25,
-    "settled": 7,
-    "won": 3,
-    "placed": 2,
-    "lost": 2,
+    "settled": 11,
+    "won": 4,
+    "placed": 3,
+    "lost": 4,
     "nr": 1,
-    "pending": 17
+    "pending": 13
   },
   "day": {
     "bet": 0.4,
     "units": 4,
     "horses": 25,
-    "bet_horses": 7,
+    "bet_horses": 11,
     "total_stake": 9.6
   },
-  "staked": 2.8,
-  "returned": 3.91,
-  "profit": 1.11,
+  "staked": 4.4,
+  "returned": 5.15,
+  "profit": 0.75,
   "bank": {
     "start": -821.69,
-    "end": -820.58,
+    "end": -820.94,
     "next_stake": 0.4,
     "ladder": [
       2,
@@ -633,6 +633,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -820.58
+    "season_end": -820.94
   }
 }
