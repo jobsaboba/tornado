@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T15:01:15+0000",
+  "updated": "2027-01-01T15:31:21+0000",
   "races": [
     {
       "time": "11:45",
@@ -522,11 +522,11 @@
           "odds": "11/4",
           "jockey": "Jack Tudor",
           "trainer": "Christian Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -822.26
         }
       ]
     },
@@ -550,7 +550,7 @@
           "res": "WIN",
           "stake": 0.3,
           "profit": 0.29,
-          "bank": -821.67
+          "bank": -821.97
         }
       ]
     },
@@ -574,7 +574,7 @@
           "res": "WIN",
           "stake": 0.3,
           "profit": 0.54,
-          "bank": -821.13
+          "bank": -821.43
         }
       ]
     },
@@ -618,11 +618,11 @@
           "odds": "9/2",
           "jockey": "Liam Harrison",
           "trainer": "Miss E C Lavelle",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.02,
+          "bank": -821.45
         }
       ]
     },
@@ -642,11 +642,11 @@
           "odds": "16/1",
           "jockey": "Craig Nichol",
           "trainer": "Ewan Whillans",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 2.88,
+          "bank": -818.57
         }
       ]
     },
@@ -894,26 +894,26 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 17,
-    "won": 4,
-    "placed": 7,
-    "lost": 6,
+    "settled": 20,
+    "won": 5,
+    "placed": 8,
+    "lost": 7,
     "nr": 9,
-    "pending": 11
+    "pending": 8
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 37,
-    "bet_horses": 17,
+    "bet_horses": 20,
     "total_stake": 8.4
   },
-  "staked": 5.1,
-  "returned": 4.76,
-  "profit": -0.34,
+  "staked": 6.0,
+  "returned": 8.22,
+  "profit": 2.22,
   "bank": {
     "start": -820.79,
-    "end": -821.13,
+    "end": -818.57,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -922,6 +922,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -821.13
+    "season_end": -818.57
   }
 }
