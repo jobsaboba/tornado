@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T16:01:16+0000",
+  "updated": "2027-01-01T16:31:34+0000",
   "races": [
     {
       "time": "11:45",
@@ -786,11 +786,11 @@
           "odds": "7/2",
           "jockey": "Oliver Stammers",
           "trainer": "Grant Tuer",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -816.67
         }
       ]
     },
@@ -810,11 +810,11 @@
           "odds": "7/2",
           "jockey": "Edward Greatrex",
           "trainer": "Ian Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -816.97
         }
       ]
     },
@@ -894,26 +894,26 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 23,
+    "settled": 25,
     "won": 6,
     "placed": 9,
-    "lost": 8,
+    "lost": 10,
     "nr": 9,
-    "pending": 5
+    "pending": 3
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 37,
-    "bet_horses": 23,
+    "bet_horses": 25,
     "total_stake": 8.4
   },
-  "staked": 6.9,
+  "staked": 7.5,
   "returned": 11.32,
-  "profit": 4.42,
+  "profit": 3.82,
   "bank": {
     "start": -820.79,
-    "end": -816.37,
+    "end": -816.97,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -922,6 +922,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -816.37
+    "season_end": -816.97
   }
 }
