@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T15:31:21+0000",
+  "updated": "2027-01-01T16:01:16+0000",
   "races": [
     {
       "time": "11:45",
@@ -666,11 +666,11 @@
           "odds": "14/1",
           "jockey": "Jack Tudor",
           "trainer": "Christian Williams",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 2.52,
+          "bank": -816.05
         }
       ]
     },
@@ -690,11 +690,11 @@
           "odds": "7/2",
           "jockey": "Alex Jary",
           "trainer": "N Tinkler",
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -816.35
         }
       ]
     },
@@ -714,11 +714,11 @@
           "odds": "9/2",
           "jockey": "Mr B M Coonan",
           "trainer": "William P Murphy",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.02,
+          "bank": -816.37
         }
       ]
     },
@@ -894,26 +894,26 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 20,
-    "won": 5,
-    "placed": 8,
-    "lost": 7,
+    "settled": 23,
+    "won": 6,
+    "placed": 9,
+    "lost": 8,
     "nr": 9,
-    "pending": 8
+    "pending": 5
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 37,
-    "bet_horses": 20,
+    "bet_horses": 23,
     "total_stake": 8.4
   },
-  "staked": 6.0,
-  "returned": 8.22,
-  "profit": 2.22,
+  "staked": 6.9,
+  "returned": 11.32,
+  "profit": 4.42,
   "bank": {
     "start": -820.79,
-    "end": -818.57,
+    "end": -816.37,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -922,6 +922,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -818.57
+    "season_end": -816.37
   }
 }
