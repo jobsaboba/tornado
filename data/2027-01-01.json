@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated": "2027-01-01T05:30:02+0000",
+  "updated": "2027-01-01T13:01:11+0000",
   "races": [
     {
       "time": "11:45",
@@ -18,11 +18,11 @@
           "odds": "7/2",
           "jockey": "Troy Walsh",
           "trainer": "D Pipe",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": 0.63,
+          "bank": -820.16
         }
       ]
     },
@@ -42,11 +42,11 @@
           "odds": "11/8",
           "jockey": "Danny Gilligan",
           "trainer": "G Elliott",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.11,
+          "bank": -820.27
         }
       ]
     },
@@ -67,8 +67,8 @@
           "jockey": "Jonjo O'Neill Jr.",
           "trainer": "J & A O'Neill",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -90,11 +90,11 @@
           "odds": "1/1",
           "jockey": "Jack Stenhouse",
           "trainer": "P Hobbs & J White",
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.12,
+          "bank": -820.39
         }
       ]
     },
@@ -114,11 +114,11 @@
           "odds": "7/2",
           "jockey": "James Bowen",
           "trainer": "O Murphy",
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -820.69
         }
       ]
     },
@@ -139,10 +139,10 @@
           "jockey": "Sean Houlihan",
           "trainer": "P Hobbs & J White",
           "pos": 0,
-          "res": null,
+          "res": "LOSE",
           "stake": 0.3,
-          "profit": null,
-          "bank": null
+          "profit": -0.3,
+          "bank": -820.99
         }
       ]
     },
@@ -259,8 +259,8 @@
           "jockey": "Joshua Halford",
           "trainer": "G Elliott",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -283,8 +283,8 @@
           "jockey": "Lewis Edmunds",
           "trainer": "Harry Charlton",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -307,8 +307,8 @@
           "jockey": "Paul O'Brien",
           "trainer": "Harry Derham",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -331,8 +331,8 @@
           "jockey": "Peter Kavanagh",
           "trainer": "J Parkinson & S Smith",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -451,8 +451,8 @@
           "jockey": "C Gethings",
           "trainer": "K Bailey & M Nicholls",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -595,8 +595,8 @@
           "jockey": "Shane Fitzgerald",
           "trainer": "Tim Vaughan",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -739,8 +739,8 @@
           "jockey": "Harry Skelton",
           "trainer": "D Skelton",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -763,8 +763,8 @@
           "jockey": "Charles Bishop",
           "trainer": "Eve Johnson Houghton",
           "pos": 0,
-          "res": null,
-          "stake": 0.3,
+          "res": "NR",
+          "stake": null,
           "profit": null,
           "bank": null
         }
@@ -894,26 +894,26 @@
   "score": {
     "picks": 37,
     "races": 37,
-    "settled": 0,
-    "won": 0,
-    "placed": 0,
-    "lost": 0,
-    "nr": 0,
-    "pending": 37
+    "settled": 5,
+    "won": 1,
+    "placed": 2,
+    "lost": 2,
+    "nr": 9,
+    "pending": 23
   },
   "day": {
     "bet": 0.3,
     "units": 3,
     "horses": 37,
-    "bet_horses": 0,
-    "total_stake": 11.1
+    "bet_horses": 5,
+    "total_stake": 8.4
   },
-  "staked": 0,
-  "returned": 0,
-  "profit": 0,
+  "staked": 1.5,
+  "returned": 1.3,
+  "profit": -0.2,
   "bank": {
     "start": -820.79,
-    "end": -820.79,
+    "end": -820.99,
     "next_stake": 0.3,
     "ladder": [
       1,
@@ -922,6 +922,6 @@
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -820.79
+    "season_end": -820.99
   }
 }
