@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "updated": "2027-01-02T13:30:52+0000",
+  "updated": "2027-01-02T14:00:41+0000",
   "races": [
     {
       "time": "11:35",
@@ -186,11 +186,11 @@
           "odds": "10/1",
           "jockey": "Sean Quinlan",
           "trainer": "N W Alexander",
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.2,
+          "bank": -817.48
         }
       ]
     },
@@ -210,11 +210,11 @@
           "odds": "5/1",
           "jockey": "Mark Walsh",
           "trainer": "R Tyner",
-          "pos": 0,
-          "res": null,
+          "pos": 1,
+          "res": "WIN",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": 0.6,
+          "bank": -816.88
         }
       ]
     },
@@ -234,11 +234,11 @@
           "odds": "12/1",
           "jockey": "Jason Watson",
           "trainer": "A M Balding",
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.2,
+          "bank": -817.08
         }
       ]
     },
@@ -282,11 +282,11 @@
           "odds": "3/1",
           "jockey": "T Eaves",
           "trainer": "James Owen",
-          "pos": 0,
-          "res": null,
+          "pos": 3,
+          "res": "PLACE",
           "stake": 0.2,
-          "profit": null,
-          "bank": null
+          "profit": -0.04,
+          "bank": -817.12
         }
       ]
     },
@@ -822,32 +822,32 @@
   "score": {
     "picks": 34,
     "races": 34,
-    "settled": 5,
-    "won": 3,
-    "placed": 1,
-    "lost": 1,
+    "settled": 9,
+    "won": 4,
+    "placed": 2,
+    "lost": 3,
     "nr": 6,
-    "pending": 23
+    "pending": 19
   },
   "day": {
     "bet": 0.2,
     "units": 2,
     "horses": 34,
-    "bet_horses": 5,
+    "bet_horses": 9,
     "total_stake": 5.6
   },
-  "staked": 1.0,
-  "returned": 1.38,
-  "profit": 0.38,
+  "staked": 1.8,
+  "returned": 2.34,
+  "profit": 0.54,
   "bank": {
     "start": -817.66,
-    "end": -817.28,
+    "end": -817.12,
     "next_stake": 0.2,
     "ladder": [
       2
     ],
     "unit": 0.1,
     "season_start": 10.0,
-    "season_end": -817.28
+    "season_end": -817.12
   }
 }
